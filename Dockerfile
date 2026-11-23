@@ -12,6 +12,9 @@ COPY docker-entrypoint.sh /docker-entrypoint-fz.sh
 RUN chmod +x /docker-entrypoint-fz.sh
 COPY nginx.conf /etc/nginx/nginx.conf
 COPY index.html /usr/share/nginx/html/index.html
+COPY fonts/bebas-neue-latin.woff2 /usr/share/nginx/html/fonts/bebas-neue-latin.woff2
+COPY fonts/dm-sans-latin.woff2 /usr/share/nginx/html/fonts/dm-sans-latin.woff2
+COPY fonts/playfair-display-latin.woff2 /usr/share/nginx/html/fonts/playfair-display-latin.woff2
 COPY 404.html /usr/share/nginx/html/404.html
 COPY ads.txt /usr/share/nginx/html/ads.txt
 COPY privacidad.html /usr/share/nginx/html/privacidad.html
