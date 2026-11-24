@@ -44,6 +44,7 @@ function readForm(req) {
       resolve(o);
     });
     req.on('error', () => resolve(Object.create(null)));
+    req.on('close', () => resolve(Object.create(null))); // petición cortada (p. ej. >16 KB): no dejar la promesa colgada
   });
 }
 
