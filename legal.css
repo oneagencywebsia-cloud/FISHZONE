@@ -50,6 +50,10 @@ a:hover{text-decoration:underline}
 table.lz-table{width:100%; border-collapse:collapse; margin:1rem 0; font-size:.88rem}
 table.lz-table th,table.lz-table td{border:1px solid var(--border); padding:.55rem .7rem; text-align:left; vertical-align:top}
 table.lz-table th{background:var(--bg2); color:var(--gold-soft); font-weight:600}
+@media(max-width:520px){
+table.lz-table{display:block; overflow-x:auto; -webkit-overflow-scrolling:touch; font-size:.8rem}
+table.lz-table th,table.lz-table td{padding:.45rem .45rem}
+}
 .lz-btn{
   display:inline-flex; align-items:center; gap:.5rem; background:linear-gradient(135deg,var(--gold),#a8862f);
   color:#1a1205; font-weight:700; padding:.7rem 1.5rem; border-radius:50px; margin:.3rem .4rem .3rem 0;
