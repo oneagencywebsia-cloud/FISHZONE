@@ -92,5 +92,7 @@ COPY logotipo-512-v3-pc.webp /usr/share/nginx/html/logotipo-512-v3-pc.webp
 COPY logotipo-1024-v3.webp /usr/share/nginx/html/logotipo-1024-v3.webp
 COPY logotipo-1024-v3-pc.webp /usr/share/nginx/html/logotipo-1024-v3-pc.webp
 COPY img/ /usr/share/nginx/html/img/
+# Si la configuración de nginx no es válida, la construcción falla y sigue publicada la versión anterior.
+RUN nginx -t
 EXPOSE 80
 CMD ["/docker-entrypoint-fz.sh"]
