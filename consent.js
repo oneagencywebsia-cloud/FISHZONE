@@ -59,7 +59,7 @@
     bar.innerHTML =
       '<p>Usamos cookies de analítica (Google Analytics) para saber qué guías son útiles y mejorar FishZone. ' +
       'Solo se activan si aceptas; sin tu permiso no se guarda nada en tu dispositivo. ' +
-      '<a href="/cookies.html">Más información</a></p>' +
+      '<a href="/cookies.html">Política de cookies</a></p>' +
       '<div class="fz-c-btns"><button type="button" data-v="denied">Rechazar</button>' +
       '<button type="button" data-v="granted">Aceptar analítica</button></div>';
     bar.addEventListener('click', function (e) {
