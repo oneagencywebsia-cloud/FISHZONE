@@ -17,7 +17,7 @@ const num = (s, min, max, dec) => {
 };
 
 /* Devuelve { ok, errors[], value }. Todo lo que llega del cliente se trata como hostil. */
-function validate(f) {
+function validate(f, opts) {
   const errors = [];
   const v = {};
   v.alias = clean(f.alias, 24);
@@ -36,9 +36,11 @@ function validate(f) {
   if (v.zone && (!/^[\p{L}\p{N} .,'()/\-ºª]{1,60}$/u.test(v.zone) || hasContact(v.zone) || COORD.test(v.zone))) errors.push('La zona solo admite el nombre del embalse, río o playa (sin coordenadas ni enlaces).');
   v.weightKg = num(f.peso, 0.1, 80, 10);
   if (Number.isNaN(v.weightKg)) errors.push('El peso debe estar entre 0,1 y 80 kg.');
+  else if (v.weightKg === null && !(opts && opts.lenient)) errors.push('Indica el peso (kg). Lo pedimos para comprobar que la talla es legal y para que la comunidad pueda comparar capturas reales. Pésala rápido y con el pez mojado, o ponlo lo más ajustado que puedas.');
   v.lengthCm = num(f.longitud, 5, 250, 1);
   if (Number.isNaN(v.lengthCm)) errors.push('La longitud debe estar entre 5 y 250 cm.');
   v.released = f.suelta === 'on' || f.suelta === '1';
+  if (!v.released && !(opts && opts.lenient)) errors.push('Solo publicamos capturas devueltas al agua. En FishZone enseñamos pesca responsable: el pez que sueltas hoy es el que podrá pescar otra persona mañana. Si no la devolviste, no podemos publicarla.');
   v.comment = clean(f.comentario, 240);
   if (v.comment && (hasContact(v.comment) || COORD.test(v.comment))) errors.push('El comentario no puede incluir enlaces, correos, teléfonos ni coordenadas.');
   if (f.consent !== 'on') errors.push('Debes aceptar la publicación de la foto en FishZone.');
