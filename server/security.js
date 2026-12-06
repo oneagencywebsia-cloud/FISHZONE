@@ -7,6 +7,7 @@ const cfg = require('./config');
 let secret = null;
 function loadSecret() {
   if (secret) return secret;
+  if (cfg.SESSION_SECRET && cfg.SESSION_SECRET.length < 24) console.warn('[security] SESSION_SECRET tiene menos de 24 caracteres: se ignora y se usa un secreto generado.');
   if (cfg.SESSION_SECRET && cfg.SESSION_SECRET.length >= 24) { secret = Buffer.from(cfg.SESSION_SECRET); return secret; }
   const p = path.join(cfg.DATA_DIR, '.secret');
   try { secret = Buffer.from(fs.readFileSync(p, 'utf8').trim(), 'hex'); if (secret.length >= 32) return secret; } catch (e) { /* se crea abajo */ }
