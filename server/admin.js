@@ -203,7 +203,7 @@ async function handle(req, res, url, readForm, ip) {
       await store.put(it); return redirect(res, BASE + '/?tab=approved&ok=retirada');
     }
     if ((op === 'approve' && it.status === 'pending') || (op === 'save' && it.status === 'approved')) {
-      const v = validate({ alias: f.alias, especie: f.especie, provincia: f.provincia, zona: f.zona, peso: f.peso, longitud: f.longitud, suelta: f.suelta, comentario: f.comentario, otra: f.otra, consent: 'on', legal: 'on' });
+      const v = validate({ alias: f.alias, especie: f.especie, provincia: f.provincia, zona: f.zona, peso: f.peso, longitud: f.longitud, suelta: f.suelta, comentario: f.comentario, otra: f.otra, consent: 'on', legal: 'on' }, { lenient: true });
       if (!v.ok) return send(res, 400, shell('Error', '<h1>Datos no válidos</h1><ul>' + v.errors.map(e => '<li>' + esc(e) + '</li>').join('') + '</ul><p><a href="' + BASE + '/">Volver</a></p>'));
       if (op === 'approve' && !(f.c1 && f.c2 && f.c3)) return send(res, 400, shell('Error', '<h1>Falta la comprobación</h1><p>Marca los tres puntos de la lista antes de aprobar.</p><p><a href="' + BASE + '/">Volver</a></p>'));
       const x = v.value;
