@@ -15,8 +15,24 @@ const SESSION_MS = 12 * 3600 * 1000;
 const loginLimit = sec.limiter(5, 15 * 60 * 1000);
 const loginGlobal = sec.limiter(30, 3600 * 1000); // fuerza bruta distribuida
 const sessions = new Set(); // sesiones activas: permite revocar al salir
-const SECURE = process.env.NODE_ENV === 'production';
+const MAX_SESSIONS = 50;
+// Cookie segura por defecto; solo se relaja en desarrollo local con ADMIN_ALLOW_HTTP=1.
+const SECURE = process.env.ADMIN_ALLOW_HTTP !== '1';
 const COOKIE = SECURE ? '__Host-fz_adm' : 'fz_adm';
+// El panel solo se activa con una contraseña de al menos 12 caracteres.
+const PW_OK = !!cfg.ADMIN_PASSWORD && cfg.ADMIN_PASSWORD.length >= 12;
+if (cfg.ADMIN_PASSWORD && !PW_OK) console.error('[admin] ADMIN_PASSWORD tiene menos de 12 caracteres: panel desactivado.');
+// Los intentos de login se procesan de uno en uno (retardo creciente con los fallos globales);
+// si hay demasiados en cola se rechazan con 429.
+let loginChain = Promise.resolve(), loginPending = 0;
+function throttleLogin() {
+  if (loginPending >= 10) return null;
+  loginPending++;
+  const delay = 400 + Math.min(4000, loginGlobal.peek('g') * 150);
+  const run = loginChain.then(() => new Promise(r => setTimeout(r, delay)));
+  loginChain = run.catch(() => {});
+  return run.finally(() => { loginPending--; });
+}
 
 function shell(title, inner, flash) {
   return '<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
@@ -42,7 +58,7 @@ function sameOrigin(req) {
 }
 
 function loginPage(msg) {
-  if (!cfg.ADMIN_PASSWORD) return shell('Acceso', '<h1>Panel desactivado</h1><p>Define la variable de entorno <code>ADMIN_PASSWORD</code> (mín. 12 caracteres) en EasyPanel y reinicia la aplicación para activarlo.</p>');
+  if (!PW_OK) return shell('Acceso', '<h1>Panel desactivado</h1><p>Define la variable de entorno <code>ADMIN_PASSWORD</code> (mín. 12 caracteres) en EasyPanel y reinicia la aplicación para activarlo.</p>');
   return shell('Acceso', '<h1>Acceso de administrador</h1>' + (msg ? '<p class="adm-err" role="alert">' + esc(msg) + '</p>' : '') +
     '<form method="post" action="' + BASE + '/login" class="adm-login"><label>Contraseña<input type="password" name="password" autocomplete="current-password" required autofocus></label><button type="submit">Entrar</button></form>');
 }
@@ -116,16 +132,22 @@ async function handle(req, res, url, readForm, ip) {
   const s = session(req);
 
   if (p === BASE + '/login' && req.method === 'POST') {
-    if (!cfg.ADMIN_PASSWORD) return send(res, 503, loginPage());
+    if (!PW_OK) return send(res, 503, loginPage());
     if (!sameOrigin(req)) return send(res, 403, loginPage('Solicitud no válida.'));
-    if (!loginLimit.take(ip)) return send(res, 429, loginPage('Demasiados intentos. Espera 15 minutos.'));
+    // Solo cuentan los intentos fallidos (una contraseña correcta nunca gasta intentos).
+    if (loginLimit.peek(ip) >= 5) return send(res, 429, loginPage('Demasiados intentos. Espera 15 minutos.'));
     const f = await readForm(req);
-    // Fuerza bruta distribuida: retardo creciente (nunca bloquea una contraseña correcta).
-    await new Promise(r => setTimeout(r, 400 + Math.min(4000, loginGlobal.peek('g') * 150)));
-    if (!sec.checkPassword(f.password || '')) { loginGlobal.take('g'); return send(res, 401, loginPage('Contraseña incorrecta.')); }
+    const wait = throttleLogin();
+    if (!wait) return send(res, 429, loginPage('Servidor ocupado. Inténtalo de nuevo en unos minutos.'));
+    await wait;
+    if (!sec.checkPassword(f.password || '')) {
+      loginLimit.take(ip); loginGlobal.take('g');
+      console.warn('[admin] login fallido ip=' + sec.ipHash(ip));
+      return send(res, 401, loginPage('Contraseña incorrecta.'));
+    }
     loginLimit.clear(ip);
     const nonce = sec.rand(8);
-    sessions.add(nonce); if (sessions.size > 20) sessions.delete(sessions.values().next().value);
+    sessions.add(nonce); if (sessions.size > MAX_SESSIONS) sessions.delete(sessions.values().next().value);
     const tok = sec.sign({ k: 'adm', exp: Date.now() + SESSION_MS, n: nonce });
     return redirect(res, BASE + '/', { 'Set-Cookie': cookieHeader(tok, SESSION_MS / 1000) });
   }
