@@ -42,7 +42,7 @@
     ['/blog/que-hacer-si-pescas-un-siluro.html','Si pescas un siluro','Blog']
   ];
   var LV=[['Curioso',0],['Aprendiz',30],['Pescador',80],['Veterano',160],['Maestro del agua',280]];
-  /* Preguntas con datos comprobados en la Orden de 13/01/2023, el Decreto 205/2023 y el portal de la Junta. */
+  /* Preguntas con datos comprobados en la Orden de 13/01/2023, el portal de la Junta y el Ministerio. */
   var QS=[
     ['¿Qué periodo hábil tiene la trucha común en Andalucía?',['Del 1 de mayo al 15 de octubre','Todo el año','Del 1 de julio al 25 de febrero'],0,'Solo en cotos y aguas trucheras, con captura y suelta (Orden de 13 de enero de 2023).','/pesca-a-mosca-truchas-andalucia.html','Normativa'],
     ['El barbo ibérico en Andalucía es de…',['Cupo de 5 piezas','Captura y suelta obligatoria','Pesca libre sin límites'],1,'Su periodo hábil va del 1 de julio al 25 de febrero y siempre se devuelve al agua.','/pesca-del-barbo-iberico.html','Río y embalse'],
@@ -56,16 +56,10 @@
     ['Si pescas un siluro por accidente, ¿qué debes hacer?',['Devolverlo vivo al agua','Sacrificarlo y no devolverlo al agua','Hacerle una foto y soltarlo'],1,'Está prohibido pescarlo: se sacrifica y nunca se devuelve al agua.','/pesca-del-siluro-en-andalucia.html','Río y embalse'],
     ['¿Cuántos tramos habilitados tiene el embalse de Iznájar para pescar?',['3','7','Todo el perímetro'],1,'Iznájar es el mayor embalse de Andalucía y en él están prohibidos boilies, pellets y cebado.','/embalses-de-andalucia.html','Dónde pescar'],
     ['En cotos de trucha, ¿qué artes se permiten?',['Cebos artificiales sin muerte y un solo anzuelo sin arponcillo','Gusano y masilla','Cualquier señuelo con triple'],0,'Es captura y suelta con cebo artificial sin muerte.','/pesca-a-mosca-truchas-andalucia.html','Río y embalse'],
-    ['En pesca submarina, ¿a qué distancia mínima de bañistas debes mantenerte?',['50 m','100 m','250 m'],2,'También 250 m de puertos, canales de navegación y artes de pesca profesional (Decreto 205/2023).','/pesca-submarina-andalucia.html','Mar'],
-    ['¿Cómo debe señalizarse la pesca submarina?',['Con una boya roja o naranja con bandera Alfa','Con linterna','No hace falta'],0,'La boya con la bandera «Alfa» es obligatoria durante toda la actividad.','/pesca-submarina-andalucia.html','Mar'],
-    ['¿Se puede capturar pulpo en las aguas interiores andaluzas?',['Sí, con fusil corto','No, está prohibido','Solo de noche'],1,'El pulpo, los erizos y los moluscos bivalvos están prohibidos (Decreto 205/2023, Anexo I).','/pesca-submarina-andalucia.html','Mar'],
-    ['Pescando desde la orilla en el mar, ¿cuántos anzuelos puedes usar?',['Hasta 6 repartidos en 2 cañas','Los que quieras','12 en 4 cañas'],0,'Por licencia y día; el cómputo de señuelos artificiales y dobles/triples sigue reglas propias.','/surfcasting-costa-andalucia.html','Mar'],
-    ['¿Cuál es el tope de captura marítima recreativa por licencia y día?',['5 kg (más una pieza mayor)','20 kg','Sin límite'],0,'Con carácter general: 5 kg en peso vivo o 4 kg eviscerado.','/pesca-lubina-andalucia.html','Mar'],
-    ['¿Cómo se marcan las capturas marinas?',['Cortando parte del lóbulo inferior de la aleta caudal','Con una anilla','No se marcan'],0,'Hay que marcarlas al capturarlas, sin dañar la medición de la talla.','/pesca-dorada-andalucia.html','Mar'],
     ['¿Qué bonificación tiene la tasa de licencia para menores de 16 años?',['50 %','Ninguna','Es gratis'],0,'La bonificación no exime de solicitar la licencia; menores de 14 años necesitan además autorización del tutor.','/licencia-de-pesca-en-andalucia.html','Empezar'],
     ['¿Para qué sirve la «cola de rata» en surfcasting?',['Para atraer peces','Para evitar roturas al lanzar con plomos pesados','Para medir la profundidad'],1,'Es una línea de choque cónica que absorbe el tirón del lance.','/surfcasting-costa-andalucia.html','Mar'],
     ['¿Qué especie es el barbo comizo?',['Luciobarbus comizo, autóctono del Guadalquivir','Una carpa exótica','Un híbrido de siluro'],0,'Vive en corriente moderada sobre grava y piedra.','/pesca-del-barbo-iberico.html','Río y embalse'],
-    ['¿Quién puede pescar en el mar con licencia marítima recreativa?',['Mayores de 14 años con licencia en vigor','Cualquiera sin licencia','Solo mayores de 65'],0,'Los menores de 14 pueden pescar en superficie acompañados de un adulto con licencia y con autorización escrita.','/surfcasting-costa-andalucia.html','Mar']
+    ['Desde 2026, ¿cómo se declaran las capturas de pesca recreativa en el mar?',['Con la app PescaREC','No se declaran','Por carta'],0,'Según el Ministerio, es obligatorio desde el 20 de marzo de 2026 para quien tiene licencia marítima de recreo.','/licencia-pesca-maritima-recreo-andalucia.html','Mar']
   ];
   var BASE=location.pathname.replace(/\/index\.html$/,'/');
   var HOME=BASE==='/';

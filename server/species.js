@@ -1,6 +1,6 @@
 'use strict';
 /* Catálogo cerrado de especies y zonas: evita texto libre en los campos que alimentan alt, títulos y JSON-LD.
-   `note` es el recordatorio legal que ve el moderador (Orden de 13/01/2023 y Decreto 205/2023). */
+   `note` es el recordatorio legal que ve el moderador (Orden de 13/01/2023; el Decreto 205/2023 de mar está anulado desde 12/2025). */
 const SPECIES = [
   { id: 'black-bass', label: 'Black bass', guide: '/pesca-black-bass-andalucia.html', kind: 'continental', note: 'Exótica: solo en las áreas autorizadas; fuera de ellas no puede devolverse al agua.' },
   { id: 'carpa', f: true, label: 'Carpa', guide: '/carpfishing-andalucia.html', kind: 'continental', note: 'Exótica: solo en áreas autorizadas. Sin cebado.' },

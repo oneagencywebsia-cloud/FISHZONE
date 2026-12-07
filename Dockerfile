@@ -76,6 +76,8 @@ COPY capturas.js /usr/share/nginx/html/capturas.js
 COPY engage.js /usr/share/nginx/html/engage.js
 COPY robots.txt /usr/share/nginx/html/robots.txt
 COPY llms.txt /usr/share/nginx/html/llms.txt
+COPY llms-full.txt /usr/share/nginx/html/llms-full.txt
+COPY 2b2ccecb6e9ee692d2c0ac4077d1b1f8.txt /usr/share/nginx/html/2b2ccecb6e9ee692d2c0ac4077d1b1f8.txt
 COPY sitemap.xml /usr/share/nginx/html/sitemap.xml
 COPY site.webmanifest /usr/share/nginx/html/site.webmanifest
 COPY og-image.jpg /usr/share/nginx/html/og-image.jpg

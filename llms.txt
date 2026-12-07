@@ -4,10 +4,19 @@
 
 Comunidad gratuita de WhatsApp: https://chat.whatsapp.com/Cn9MtWiwwnvDSQU1Wx3j5s
 
+## Datos clave (pesca en Andalucía, 2026)
+
+- Ríos, embalses y lagunas: licencia de pesca continental de la Junta de Andalucía, 8,14 € al año (4,08 € más para trucha).
+- Mar: licencia de pesca marítima de recreo, distinta de la continental; desde el 20 de marzo de 2026 hay que declarar capturas con PescaREC (Ministerio).
+- El Decreto 205/2023 (pesca marítima recreativa en aguas interiores) fue anulado por el TSJA en diciembre de 2025.
+- El siluro es especie invasora y su pesca está prohibida.
+- Guía principal: https://fishzone.es/donde-pescar-en-andalucia.html
+- Texto ampliado para asistentes: https://fishzone.es/llms-full.txt
+
 ## Principiantes y equipo
 
 - [Cómo empezar a pescar: guía para principiantes paso a paso](https://fishzone.es/guia-principiantes-pesca.html): Todo lo que necesitas para empezar a pescar: equipo básico, licencia, primeros nudos y montajes, dónde ir en Andalucía y errores que evitar.
-- [Licencia de pesca Andalucía 2026: cómo sacarla paso a paso](https://fishzone.es/licencia-de-pesca-en-andalucia.html): Cómo sacar la licencia de pesca continental en Andalucía paso a paso: quién la necesita, precio, validez y dónde tramitarla online.
+- [Licencia de pesca Andalucía 2026: 8,14 € y cómo sacarla](https://fishzone.es/licencia-de-pesca-en-andalucia.html): Licencia de pesca continental en Andalucía 2026: 8,14 € al año, válida 1, 3 o 5 años. Cómo sacarla online paso a paso, con o sin certificado digital.
 - [Equipo básico para empezar a pescar en Andalucía](https://fishzone.es/equipo-basico-para-empezar-a-pescar.html): Qué comprar para empezar a pescar en Andalucía: licencia, caña, carrete, línea y accesorios. Checklist y en qué gastar primero.
 - [Primera salida de pesca: checklist y errores](https://fishzone.es/primera-salida-de-pesca-checklist.html): Checklist para tu primera salida de pesca en Andalucía: licencia, material, sitio, horario y los errores de principiante más comunes. Prepárala sin agobios.
 - [Cañas y carretes para pescar: cómo elegir tu equipo (2026)](https://fishzone.es/canas-y-carretes-guia.html): Cómo elegir caña y carrete según la técnica: spinning, carpfishing, surfcasting y mosca. Longitudes, potencias y tamaños recomendados.
@@ -26,8 +35,8 @@ Comunidad gratuita de WhatsApp: https://chat.whatsapp.com/Cn9MtWiwwnvDSQU1Wx3j5s
 - [Pesca en Cádiz: embalses, mejillón cebra y costa (2026)](https://fishzone.es/pesca-en-cadiz.html): Dónde se puede pescar en Cádiz: embalses de Zahara, Arcos, Bornos, Los Hurones y Guadalcacín con mejillón cebra, el Majaceite, lagunas vedadas y la costa.
 - [Pesca en Huelva: embalses, refugios y costa (2026)](https://fishzone.es/pesca-en-huelva.html): Dónde se puede pescar en Huelva: embalses de Aracena, Beas, Piedras y Jarrama, el coto Silillos, los refugios de Doñana y Palos, y la costa onubense.
 - [Pesca en el embalse de Iznájar: tramos y normas (2026)](https://fishzone.es/pesca-embalse-iznajar.html): Los 7 tramos habilitados con mapa, horario, líneas, cebos prohibidos, barco y desinfección según la Orden de 2023.
-- [Licencia de pesca marítima de recreo en Andalucía (2026)](https://fishzone.es/licencia-pesca-maritima-recreo-andalucia.html): Las 4 clases de licencia marítima de recreo de la Junta (tierra, embarcación, colectiva y submarina), vigencia y cómo sacarla; distinta de la continental.
-- [Dónde pescar en Andalucía: guía por provincias (2026)](https://fishzone.es/donde-pescar-en-andalucia.html): Las 8 provincias con embalses, ríos, refugios donde no se puede pescar, licencia y normas según la Orden de 2023.
+- [Licencia de pesca marítima de recreo en Andalucía (2026)](https://fishzone.es/licencia-pesca-maritima-recreo-andalucia.html): Licencia de pesca marítima de recreo en Andalucía: las 4 clases, cómo sacarla y la declaración obligatoria de capturas con PescaREC (2026).
+- [Pesca en Andalucía 2026: dónde pescar y qué licencia](https://fishzone.es/donde-pescar-en-andalucia.html): Pesca en Andalucía: dónde pescar en las 8 provincias, qué licencia necesitas para río o mar, especies y normas oficiales, en una sola guía.
 - [Pesca en Almería: coto Andarax, refugios y costa (2026)](https://fishzone.es/pesca-en-almeria.html): El coto de trucha Andarax, las aguas trucheras de Andarax y Adra, los refugios de Sierra Nevada y la costa almeriense.
 - [Embalses para pescar en Andalucía 2026: normas y tramos](https://fishzone.es/embalses-de-andalucia.html): Iznájar, La Breña II, Bembézar, Encinarejo y Rules: especies, normas especiales y dónde se puede pescar. Con ubicaciones en Google Maps.
 - [Calendario de pesca en Andalucía 2026: qué pescar cada mes](https://fishzone.es/calendario-de-pesca-en-andalucia.html): Mes a mes, qué especie pica en Andalucía, con qué técnica y en qué zona. Planifica tus salidas de enero a diciembre con el calendario de FishZone.
@@ -55,7 +64,7 @@ Comunidad gratuita de WhatsApp: https://chat.whatsapp.com/Cn9MtWiwwnvDSQU1Wx3j5s
 - [Cebos para carpa: boilies, maíz y pellets que funcionan](https://fishzone.es/cebos-y-boilies-carpa.html): Cebos para carpa en Andalucía: maíz, boilies, pellets y tigers. Qué cebo usar según la estación y qué dice la normativa sobre cebos y cebado.
 - [Cañas para carpfishing: cómo elegir la tuya](https://fishzone.es/canas-para-carpfishing.html): Qué caña de carpfishing elegir: longitud, test curve, anillas y secciones según dónde pescas en Andalucía. Guía de compra sin humo.
 - [Surfcasting en la costa de Andalucía: técnica y equipo](https://fishzone.es/surfcasting-costa-andalucia.html): Surfcasting en Andalucía: cómo pescar desde la playa, equipo, cebos, cómo leer la playa y mejores zonas de Cádiz, Huelva y Málaga.
-- [Pesca submarina en Andalucía: cómo empezar y normativa](https://fishzone.es/pesca-submarina-andalucia.html): Cómo iniciarte en la pesca submarina a pulmón en Andalucía con seguridad: equipo básico, técnicas, especies y la licencia y normas que debes cumplir.
+- [Pesca submarina en Andalucía: cómo empezar y normativa](https://fishzone.es/pesca-submarina-andalucia.html): Pesca submarina en Andalucía: licencia de clase 4, qué cambió al anularse el Decreto 205/2023, equipo, técnicas y seguridad a pulmón.
 
 ## Blog de temporada
 
