@@ -48,6 +48,8 @@ COPY especies-invasoras-pesca-andalucia.html /usr/share/nginx/html/especies-inva
 COPY primera-salida-de-pesca-checklist.html /usr/share/nginx/html/primera-salida-de-pesca-checklist.html
 COPY que-comprar-para-surfcasting.html /usr/share/nginx/html/que-comprar-para-surfcasting.html
 COPY que-comprar-para-pesca-a-spinning.html /usr/share/nginx/html/que-comprar-para-pesca-a-spinning.html
+COPY licencia-interautonomica-pesca.html /usr/share/nginx/html/licencia-interautonomica-pesca.html
+COPY sonda-en-kayak-pesca-andalucia.html /usr/share/nginx/html/sonda-en-kayak-pesca-andalucia.html
 COPY surfcasting-costa-andalucia.html /usr/share/nginx/html/surfcasting-costa-andalucia.html
 COPY pesca-submarina-andalucia.html /usr/share/nginx/html/pesca-submarina-andalucia.html
 COPY pesca-en-sevilla.html /usr/share/nginx/html/pesca-en-sevilla.html

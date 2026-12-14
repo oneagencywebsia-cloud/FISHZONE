@@ -4,7 +4,7 @@
 
   <url>
     <loc>https://fishzone.es/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -23,7 +23,7 @@
 
   <url>
     <loc>https://fishzone.es/embalses-de-andalucia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -65,7 +65,7 @@
 
   <url>
     <loc>https://fishzone.es/licencia-de-pesca-en-andalucia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -145,7 +145,7 @@
   </url>
   <url>
     <loc>https://fishzone.es/normativa-pesca-continental-andalucia.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -243,7 +243,7 @@
   </url>
   <url>
     <loc>https://fishzone.es/donde-pescar-en-andalucia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -354,6 +354,18 @@
   <url>
     <loc>https://fishzone.es/montaje-helicoptero-carpfishing.html</loc>
     <lastmod>2026-11-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fishzone.es/licencia-interautonomica-pesca.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fishzone.es/sonda-en-kayak-pesca-andalucia.html</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

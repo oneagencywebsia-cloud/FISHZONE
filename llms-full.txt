@@ -1,5 +1,5 @@
 # FishZone: pesca en Andalucía (texto ampliado)
-> Resumen y preguntas frecuentes de cada guía de https://fishzone.es/. Las normas pueden cambiar: confirma en la fuente oficial enlazada en cada página. Generado el 7 de diciembre de 2026.
+> Resumen y preguntas frecuentes de cada guía de https://fishzone.es/. Las normas pueden cambiar: confirma en la fuente oficial enlazada en cada página. Generado el 14 de diciembre de 2026.
 
 ## Dónde pescar en Córdoba (2026): Genil, embalses y zonas
 URL: https://fishzone.es/pesca-en-cordoba.html
@@ -101,7 +101,7 @@ Sí. Para pescar en aguas continentales de Andalucía necesitas la licencia de p
 
 **¿A partir de qué edad hace falta licencia?** La Junta no pide examen ni curso a ningún solicitante. Los menores de 16 años tienen una bonificación del 50 % en la tasa de la licencia básica, pero esa bonificación no les exime de solicitarla. Si el solicitante es menor de 14 años, además del DNI hay que aportar la autorización y el DNI de su tutor legal.
 
-**¿La licencia de Andalucía vale en otras comunidades?** La licencia de pesca continental de Andalucía vale en las aguas continentales andaluzas. Desde 2026 existe además la licencia interautonómica de pesca (25 euros, un año, con la licencia básica y los recargos incluidos), fruto de un convenio entre Andalucía, Aragón, Castilla-La Mancha, Castilla y León, Madrid, la Comunitat Valenciana, Extremadura, Galicia, Asturias y Murcia.
+**¿La licencia de Andalucía vale en otras comunidades?** La licencia de pesca continental de Andalucía vale en las aguas continentales andaluzas. Desde 2026 existe además la licencia interautonómica de pesca (25 euros, un año, con la licencia básica y los recargos incluidos), fruto de un convenio entre Andalucía, Aragón, Castilla-La Mancha, Castilla y León, Madrid, la Comunitat Valenciana, Extremadura, Galicia, Asturias y Murcia. Más detalle en la guía de la licencia interautonómica.
 
 **¿Puedo sacar la licencia sin certificado digital?** Sí, pero el primer paso cambia. Con certificado digital se obtiene el NIR de forma telemática. Sin él, hay que solicitarlo en la Delegación Territorial de tu provincia, de forma presencial o mediante presentación electrónica general con copia del DNI. Con el NIR asignado, ya puedes obtener la licencia por internet, directamente o a través de un representante.
 
@@ -626,3 +626,31 @@ El montaje helicóptero deja que el bajo de línea gire libremente alrededor de 
 **¿Conviene usar un plomo con sistema de suelta?** Sí, es una buena práctica: si la línea se rompe, el pez no arrastra el plomo.
 
 **¿Qué dice la normativa sobre cañas y anzuelos?** En la pesca continental de Andalucía se permite un máximo de dos cañas con un solo anzuelo cada una. Consulta los detalles en la guía de normativa.
+
+## Licencia interautonómica de pesca: precio y qué incluye
+URL: https://fishzone.es/licencia-interautonomica-pesca.html
+
+La licencia interautonómica de pesca cuesta 25 euros, se expide solo por un año e incluye la licencia básica y los recargos de trucha y de medio auxiliar con y sin motor, sin pagar nada más. Nace de un convenio firmado el 18 de febrero de 2026 por el Ministerio de Agricultura, Pesca y Alimentación y las comunidades autónomas.
+
+**¿Cuánto cuesta la licencia interautonómica de pesca?** Cuesta 25 euros al año, según las tasas de pesca de 2026 de la Junta de Andalucía. Incluye la licencia básica y los recargos de trucha y de medio auxiliar con y sin motor.
+
+**¿Cuánto dura la licencia interautonómica de pesca?** Solo se puede expedir por un año. El resto de licencias de pesca continental pueden pedirse por 1, 3 o 5 años.
+
+**¿Incluye la licencia de trucha y la de embarcación?** Sí. Según la Junta, incluye la licencia básica y los recargos de pesca de trucha, de medio auxiliar con motor y de medio auxiliar sin motor, sin pago adicional.
+
+**¿Se aplican los descuentos o la gratuidad para mayores de 65?** No. La Junta indica que las exenciones y bonificaciones no se aplican a la tarifa de la licencia interautonómica.
+
+**¿Vale para pescar en el mar?** No. Es una licencia de pesca continental. Para pescar en el mar hace falta la licencia de pesca marítima de recreo.
+
+## Sonda en el kayak de pesca en Andalucía: qué dice la ley
+URL: https://fishzone.es/sonda-en-kayak-pesca-andalucia.html
+
+En aguas continentales de Andalucía no puedes pescar con una sonda instalada en el kayak: la Orden de 13 de enero de 2023 prohíbe los aparatos de localización, el sonar y los buscadores de peces instalados en embarcaciones o medios de flotación. Además, el kayak debe estar inscrito y pagar la tasa anual.
+
+**¿Se puede usar sonda en el kayak de pesca en Andalucía?** En aguas continentales no: la Orden de 13 de enero de 2023 prohíbe los aparatos de localización, el sonar y los buscadores de peces instalados en embarcaciones o medios de navegación o flotación, y los kayaks están incluidos en esa categoría.
+
+**¿El kayak de pesca necesita registro en Andalucía?** Sí. Los kayaks, las piraguas y los patos de menos de 2,5 metros deben obtener el NIRA y pagar la tasa anual; las embarcaciones de más de 2,5 metros necesitan matrícula visible.
+
+**¿Puedo llevar la sonda en la mochila sin instalarla?** La Orden prohíbe los aparatos instalados y no contiene una excepción expresa para llevarlos sin montar. Confírmalo por escrito con la Delegación Territorial antes de hacerlo.
+
+**¿Es lo mismo en el mar?** No. Esta norma es de pesca continental. En el mar rigen otras normas y otra licencia, la de pesca marítima de recreo.
