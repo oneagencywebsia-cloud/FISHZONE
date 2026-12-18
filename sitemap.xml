@@ -30,7 +30,7 @@
 
   <url>
     <loc>https://fishzone.es/carpfishing-andalucia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -72,7 +72,7 @@
 
   <url>
     <loc>https://fishzone.es/calendario-de-pesca-en-andalucia.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -114,7 +114,7 @@
 
   <url>
     <loc>https://fishzone.es/cebos-y-boilies-carpa.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -145,7 +145,7 @@
   </url>
   <url>
     <loc>https://fishzone.es/normativa-pesca-continental-andalucia.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -225,7 +225,7 @@
   </url>
   <url>
     <loc>https://fishzone.es/pesca-embalse-iznajar.html</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -366,6 +366,24 @@
   <url>
     <loc>https://fishzone.es/sonda-en-kayak-pesca-andalucia.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fishzone.es/pesca-nocturna-andalucia.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fishzone.es/canas-y-cebos-permitidos-pesca-andalucia.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://fishzone.es/especies-pescables-y-tallas-minimas-andalucia.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

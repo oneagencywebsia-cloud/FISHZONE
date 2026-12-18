@@ -50,6 +50,9 @@ COPY que-comprar-para-surfcasting.html /usr/share/nginx/html/que-comprar-para-su
 COPY que-comprar-para-pesca-a-spinning.html /usr/share/nginx/html/que-comprar-para-pesca-a-spinning.html
 COPY licencia-interautonomica-pesca.html /usr/share/nginx/html/licencia-interautonomica-pesca.html
 COPY sonda-en-kayak-pesca-andalucia.html /usr/share/nginx/html/sonda-en-kayak-pesca-andalucia.html
+COPY pesca-nocturna-andalucia.html /usr/share/nginx/html/pesca-nocturna-andalucia.html
+COPY canas-y-cebos-permitidos-pesca-andalucia.html /usr/share/nginx/html/canas-y-cebos-permitidos-pesca-andalucia.html
+COPY especies-pescables-y-tallas-minimas-andalucia.html /usr/share/nginx/html/especies-pescables-y-tallas-minimas-andalucia.html
 COPY surfcasting-costa-andalucia.html /usr/share/nginx/html/surfcasting-costa-andalucia.html
 COPY pesca-submarina-andalucia.html /usr/share/nginx/html/pesca-submarina-andalucia.html
 COPY pesca-en-sevilla.html /usr/share/nginx/html/pesca-en-sevilla.html

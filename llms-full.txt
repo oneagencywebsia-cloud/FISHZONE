@@ -1,5 +1,5 @@
 # FishZone: pesca en Andalucía (texto ampliado)
-> Resumen y preguntas frecuentes de cada guía de https://fishzone.es/. Las normas pueden cambiar: confirma en la fuente oficial enlazada en cada página. Generado el 14 de diciembre de 2026.
+> Resumen y preguntas frecuentes de cada guía de https://fishzone.es/. Las normas pueden cambiar: confirma en la fuente oficial enlazada en cada página. Generado el 18 de diciembre de 2026.
 
 ## Dónde pescar en Córdoba (2026): Genil, embalses y zonas
 URL: https://fishzone.es/pesca-en-cordoba.html
@@ -660,3 +660,48 @@ En aguas continentales de Andalucía no puedes pescar con una sonda instalada en
 **¿Puedo llevar la sonda en la mochila sin instalarla?** La Orden prohíbe los aparatos instalados y no contiene una excepción expresa para llevarlos sin montar. Confírmalo por escrito con la Delegación Territorial antes de hacerlo.
 
 **¿Es lo mismo en el mar?** No. Esta norma es de pesca continental. En el mar rigen otras normas y otra licencia, la de pesca marítima de recreo.
+
+## Pescar de noche en Andalucía: horario legal en 2026
+URL: https://fishzone.es/pesca-nocturna-andalucia.html
+
+No, con carácter general. En la pesca continental de Andalucía el horario hábil empieza una hora antes de la salida del sol y termina una hora después de su puesta. La única excepción que nombra la Orden son las competiciones oficiales de la Federación Andaluza de Pesca Deportiva cuyas bases exijan horario nocturno.
+
+**¿Se puede pescar de noche en Andalucía?** En aguas continentales no, con carácter general: el horario hábil va de una hora antes de la salida del sol a una hora después de su puesta. Solo hay excepción para competiciones oficiales de la Federación Andaluza de Pesca Deportiva con horario nocturno.
+
+**¿Se puede hacer carpfishing de noche en Andalucía?** No en aguas continentales: pescar fuera del horario hábil está prohibido, así que las sesiones nocturnas con las cañas pescando incumplen la Orden salvo en competiciones oficiales.
+
+**¿A qué hora se puede empezar a pescar?** Una hora antes de la salida del sol, según el almanaque del orto y del ocaso de tu localidad. Termina una hora después de la puesta.
+
+**¿Y en Iznájar?** El horario es más estricto: solo entre la salida y la puesta del sol, según el Anexo V de la Orden.
+
+**¿Vale esto para la pesca en el mar?** No. Esta norma es de pesca continental; en el mar rigen otras normas y otra licencia.
+
+## Cuántas cañas y qué cebos se pueden usar en Andalucía
+URL: https://fishzone.es/canas-y-cebos-permitidos-pesca-andalucia.html
+
+En aguas continentales de Andalucía el arte permitido es la caña con un solo sedal y un solo anzuelo. Se puede usar una caña en aguas trucheras y dos en el resto de aguas, con una separación máxima de hasta 10 metros de orilla entre ambas. Como cebo natural se admiten cereales, leguminosas, patata cocida, lombriz, asticot y masilla.
+
+**¿Cuántas cañas se pueden usar a la vez para pescar en Andalucía?** Una en aguas trucheras y dos en el resto de aguas y en los cotos de trucha arco iris situados en embalses, con una separación máxima de hasta 10 metros de orilla entre ambas.
+
+**¿Cuántos anzuelos se pueden usar?** Con carácter general, un solo sedal y un solo anzuelo, o un anzuelo triple para pescar con masilla, cucharilla y peces artificiales. En cebos artificiales sin muerte se admiten hasta tres imitaciones de mosca en anzuelos simples sin flecha.
+
+**¿Qué cebos naturales están permitidos?** Todos los cereales, todas las leguminosas, patata cocida, lombriz, asticot y masilla, según el artículo 9.2 de la Orden de 13 de enero de 2023.
+
+**¿Se pueden usar peces como cebo?** No. Está prohibido usar peces como cebo, y también cualquier ejemplar de especies exóticas invasoras del Catálogo, vivo o muerto.
+
+**¿Se puede cebar el agua?** No: la Orden prohíbe arrojar o incorporar al agua productos para atraer o inmovilizar a los peces, o cebar las aguas antes o durante la pesca, salvo en competiciones oficiales de la Federación Andaluza de Pesca Deportiva.
+
+## Qué peces se pueden pescar en Andalucía: tallas y periodos
+URL: https://fishzone.es/especies-pescables-y-tallas-minimas-andalucia.html
+
+Solo se pueden pescar las especies del artículo 2 de la Orden de 13 de enero de 2023: barbos, boga y trucha común en captura y suelta; albur, baila, capitán, liseta, lubina y platija con talla mínima; y black bass, lucio, carpa, carpín y trucha arco iris sin límite de talla. Cacho y tenca están prohibidos.
+
+**¿Qué peces se pueden pescar en aguas continentales de Andalucía?** Barbos, boga y trucha común en captura y suelta; albur, baila, capitán, liseta, lubina y platija con talla mínima; y black bass, lucio, carpa, carpín y trucha arco iris sin límite de talla, con las restricciones de área y coto de la Orden.
+
+**¿Se puede pescar la tenca o el cacho en Andalucía?** No. La Orden de 13 de enero de 2023 prohíbe el ejercicio de la pesca continental sobre cacho y tenca.
+
+**¿Cuándo se puede pescar el barbo en Andalucía?** Del 1 de julio al 25 de febrero, y siempre en captura y suelta con devolución inmediata al agua.
+
+**¿Cuándo se puede pescar la trucha en Andalucía?** Con carácter general del 1 de mayo al 15 de octubre, solo en cotos y aguas trucheras no declaradas refugio, y en captura y suelta. En el río Zumeta va del 1 de abril al 30 de septiembre.
+
+**¿Hay talla mínima para el black bass o el lucio?** No: la Orden los incluye entre las especies sin limitación de talla, pero solo se pueden pescar en las áreas autorizadas y fuera de ellas deben sacrificarse.
