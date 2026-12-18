@@ -3031,6 +3031,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       pending = null;
     }
     var lockRAF = 0, lockUntil = 0;
+    // Cada clic en un acceso directo abre una "navegación" numerada. Los pasos diferidos
+    // (rAF + timeouts) de una navegación anterior comprueban su número y se abandonan si ya
+    // hay otra en curso: antes, dos clics seguidos dejaban la cadena vieja viva y esta
+    // devolvía la página a la sección del primer clic con un scroll largo y visible.
+    var navSeq = 0, revealTimer = 0, armedEl = null;
+    function _instantScrollTo(y) {
+      var h = document.documentElement, prev = h.style.scrollBehavior;
+      h.style.scrollBehavior = 'auto';
+      window.scrollTo(0, y);
+      h.style.scrollBehavior = prev;
+    }
     function go(hash, preEl) {
       // Prefer the element captured at click-time; fall back to fresh query.
       var el = preEl && preEl.isConnected ? preEl : document.querySelector(hash);
@@ -3192,8 +3203,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       //      desvanecido final corra sin competir con el layout/raster.
       // Las animaciones son las mismas: solo cambia cuándo se hace el trabajo.
       var _t0 = performance.now();
+      var _seq = ++navSeq;
+      function _stale() { return _seq !== navSeq; }
+      // Si una navegación anterior se abandona con su sección "armada" (opacidad 0 esperando
+      // el revelado), se desarma: nunca puede quedarse un bloque invisible.
+      if (armedEl) { armedEl.classList.remove('hydro-arming'); armedEl = null; }
       document.documentElement.classList.add('fz-revealing');
-      setTimeout(function(){ document.documentElement.classList.remove('fz-revealing'); }, 5000);
+      clearTimeout(revealTimer);
+      revealTimer = setTimeout(function(){ document.documentElement.classList.remove('fz-revealing'); }, 5000);
       if (typeof closeMenu === 'function') closeMenu();
       var intro = document.getElementById('intro-screen');
       if (intro) { intro.remove(); document.documentElement.classList.remove('intro-active'); document.body.classList.remove('intro-active'); document.body.style.overflow = ''; document.documentElement.style.overflow = ''; }
@@ -3244,6 +3261,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         if (hydroTarget) {
           hydroTarget.classList.remove('hydro-reveal-active');
           hydroTarget.classList.add('hydro-arming');
+          armedEl = hydroTarget;
         }
         // Un único reflujo forzado: la geometría real post-expansión.
         void document.body.offsetHeight;
@@ -3262,6 +3280,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       // estado inicial (arming) antes de detonar la animación.
       function _fireHydro() {
         if (!hydroTarget) return;
+        if (armedEl === hydroTarget) armedEl = null;
         hydroTarget.classList.remove('hydro-arming');
         hydroTarget.classList.remove('hydro-reveal-active');
         void hydroTarget.offsetWidth;
@@ -3270,16 +3289,33 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         });
       }
       function _dwvEmerge() {
+        if (_stale()) return;
         var delta = Math.abs((window.scrollY || window.pageYOffset || 0) - finalY);
-        if (delta > 1) window.scrollTo(0, finalY);
+        // Corrección SIEMPRE instantánea: con scroll-behavior:smooth del <html> esta corrección
+        // se convertía en un desplazamiento visible justo cuando el velo ya se estaba retirando.
+        if (delta > 1) _instantScrollTo(finalY);
         if (veil) { veil.classList.remove('dwv-diving'); veil.classList.add('dwv-emerging'); }
         requestAnimationFrame(_fireHydro);
         setTimeout(function() {
+          if (_stale()) return;
           if (veil) veil.classList.remove('dwv-emerging');
           window.__silkTraveling = false;
+          _sweepAfterTravel();
           // El hook-set dura 1300 ms: reanudar los adornos cuando ya ha terminado.
-          setTimeout(function(){ document.documentElement.classList.remove('fz-revealing'); }, 1000);
+          clearTimeout(revealTimer);
+          revealTimer = setTimeout(function(){ document.documentElement.classList.remove('fz-revealing'); }, 1000);
         }, DWV_FADEOUT_MS);
+      }
+      // Los observers de revelado ignoran lo que ocurre durante el viaje (__silkTraveling) y un
+      // IntersectionObserver no vuelve a avisar de algo que ya está en pantalla: lo que quedó
+      // visible alrededor del destino podía quedarse sin aparecer hasta salir y volver a entrar.
+      // Al aterrizar se revela una sola vez lo que está en el viewport (una pasada de lectura).
+      function _sweepAfterTravel() {
+        // Mismo margen inferior (12 %) que el observer de .fade-in: lo que ya estaba dentro de esa
+        // franja no recibiría otro aviso al bajar y se quedaba oculto hasta pasar de largo.
+        var vh = window.innerHeight * 1.12, list = document.querySelectorAll('.fade-in:not(.visible)'), hit = [];
+        for (var i = 0; i < list.length; i++) { var r = list[i].getBoundingClientRect(); if (r.top < vh && r.bottom > 0) hit.push(list[i]); }
+        for (var j = 0; j < hit.length; j++) hit[j].classList.add('visible');
       }
       // Espera a que el hilo principal se asiente (2 fotogramas < 24 ms seguidos)
       // o a un tope de 600 ms, y entonces ejecuta fn. En un PC rápido son ~2
@@ -3299,9 +3335,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       requestAnimationFrame(function() {
         requestAnimationFrame(function() {
           setTimeout(function() {
+            if (_stale()) return;
             _prepare();
             var wait = Math.max(0, 200 - (performance.now() - _t0));
             setTimeout(function() {
+              if (_stale()) return;
               _dwvJump();
               if (veil) _whenCalm(_dwvEmerge); else { _dwvEmerge(); }
             }, wait);
