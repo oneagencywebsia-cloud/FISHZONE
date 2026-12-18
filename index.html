@@ -3313,8 +3313,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       function _sweepAfterTravel() {
         // Mismo margen inferior (12 %) que el observer de .fade-in: lo que ya estaba dentro de esa
         // franja no recibiría otro aviso al bajar y se quedaba oculto hasta pasar de largo.
-        var vh = window.innerHeight * 1.12, list = document.querySelectorAll('.fade-in:not(.visible)'), hit = [];
-        for (var i = 0; i < list.length; i++) { var r = list[i].getBoundingClientRect(); if (r.top < vh && r.bottom > 0) hit.push(list[i]); }
+        // Se mide primero el bloque contenedor (su caja siempre está maquetada) y solo se entra en los
+        // que cortan la franja: medir un .fade-in dentro de una sección aún saltada por
+        // content-visibility obligaría a maquetarla entera en plena animación de entrada.
+        var vh = window.innerHeight * 1.12, list = document.querySelectorAll('.fade-in:not(.visible)'), hit = [], boxes = new Map();
+        for (var i = 0; i < list.length; i++) {
+          var box = list[i].closest('section,footer');
+          if (box) {
+            var ok = boxes.get(box);
+            if (ok === undefined) { var br = box.getBoundingClientRect(); ok = br.top < vh && br.bottom > 0; boxes.set(box, ok); }
+            if (!ok) continue;
+          }
+          var r = list[i].getBoundingClientRect(); if (r.top < vh && r.bottom > 0) hit.push(list[i]);
+        }
         for (var j = 0; j < hit.length; j++) hit[j].classList.add('visible');
       }
       // Espera a que el hilo principal se asiente (2 fotogramas < 24 ms seguidos)
