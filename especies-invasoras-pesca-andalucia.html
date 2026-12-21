@@ -49,25 +49,107 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Inicio","item":"https://fishzone.es/"},
-      {"@type":"ListItem","position":2,"name":"Especies invasoras","item":"https://fishzone.es/especies-invasoras-pesca-andalucia.html"}
-    ]},
-    {"@type":"Article","headline":"Especies invasoras y pesca en Andalucía: qué debes saber","inLanguage":"es-ES","author":{"@type":"Organization","name":"FishZone","url":"https://fishzone.es/sobre-fishzone.html"},"datePublished":"2026-10-08","dateModified":"2026-10-11","publisher":{"@type":"Organization","name":"FishZone","logo":{"@type":"ImageObject","url":"https://fishzone.es/logotipo-512-v3.webp"}},"image":"https://fishzone.es/og-image.jpg","mainEntityOfPage":"https://fishzone.es/especies-invasoras-pesca-andalucia.html"},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"¿Qué es una especie exótica invasora?","acceptedAnswer":{"@type":"Answer","text":"Es una especie introducida fuera de su área natural que se establece y se extiende causando daños a las especies autóctonas, a los ecosistemas o a las actividades humanas. En aguas continentales, algunos ejemplos conocidos son el siluro y el mejillón cebra."}},
-      {"@type":"Question","name":"¿Puedo devolver un siluro al agua?","acceptedAnswer":{"@type":"Answer","text":"No. Según la información de la Junta de Andalucía, las capturas fortuitas de siluro no deben devolverse al agua y deben sacrificarse. Tienes los pasos en la guía de qué hacer si pescas un siluro."}},
-      {"@type":"Question","name":"¿Por qué hay que limpiar y secar el equipo entre embalses?","acceptedAnswer":{"@type":"Answer","text":"Porque larvas y restos de especies como el mejillón cebra pueden viajar adheridos a botas, sacaderas, cebos o embarcaciones y colonizar otra masa de agua. Limpiar y secar el equipo reduce mucho ese riesgo."}},
-      {"@type":"Question","name":"¿Está permitido trasladar peces vivos de un embalse a otro?","acceptedAnswer":{"@type":"Answer","text":"No. Trasladar peces vivos a otra masa de agua es una de las principales vías de propagación de especies invasoras y está prohibido. Si tienes dudas, consulta la normativa vigente."}}
-    ]}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Especies invasoras",
+          "item": "https://fishzone.es/especies-invasoras-pesca-andalucia.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Especies invasoras y pesca en Andalucía: qué debes saber",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-10-08",
+      "dateModified": "2026-10-11",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/especies-invasoras-pesca-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es una especie exótica invasora?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una especie introducida fuera de su área natural que se establece y se extiende causando daños a las especies autóctonas, a los ecosistemas o a las actividades humanas. En aguas continentales, algunos ejemplos conocidos son el siluro y el mejillón cebra."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo devolver un siluro al agua?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Según la información de la Junta de Andalucía, las capturas fortuitas de siluro no deben devolverse al agua y deben sacrificarse. Tienes los pasos en la guía de qué hacer si pescas un siluro."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué hay que limpiar y secar el equipo entre embalses?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque larvas y restos de especies como el mejillón cebra pueden viajar adheridos a botas, sacaderas, cebos o embarcaciones y colonizar otra masa de agua. Limpiar y secar el equipo reduce mucho ese riesgo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Está permitido trasladar peces vivos de un embalse a otro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Trasladar peces vivos a otra masa de agua es una de las principales vías de propagación de especies invasoras y está prohibido. Si tienes dudas, consulta la normativa vigente."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
+    }
   ]
 }
 </script>
@@ -77,7 +159,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="tecnicas"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

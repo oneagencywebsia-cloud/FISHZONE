@@ -49,29 +49,139 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Inicio","item":"https://fishzone.es/"},
-      {"@type":"ListItem","position":2,"name":"Licencia de pesca en Andalucía","item":"https://fishzone.es/licencia-de-pesca-en-andalucia.html"}
-    ]},
-    {"@type":"Article","headline":"Licencia de pesca en Andalucía: cómo sacarla paso a paso","inLanguage":"es-ES","author":{"@type":"Organization","name":"FishZone","url":"https://fishzone.es/sobre-fishzone.html"},"datePublished":"2026-06-20","dateModified":"2026-12-07","publisher":{"@type":"Organization","name":"FishZone","logo":{"@type":"ImageObject","url":"https://fishzone.es/logotipo-512-v3.webp"}},"image":"https://fishzone.es/og-image.jpg","mainEntityOfPage":"https://fishzone.es/licencia-de-pesca-en-andalucia.html"},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"¿Es obligatoria la licencia de pesca en Andalucía?","acceptedAnswer":{"@type":"Answer","text":"Sí. Para pescar en aguas continentales de Andalucía (ríos, arroyos, embalses y lagunas) necesitas la licencia de pesca continental de la Junta de Andalucía. No hace falta examen ni curso previo: basta con estar inscrito en el Registro Andaluz de Caza y Pesca Continental y tener un NIR (Número de Identificación Registral)."}},
-      {"@type":"Question","name":"¿Cuánto cuesta la licencia de pesca en Andalucía?","acceptedAnswer":{"@type":"Answer","text":"En 2026, la licencia básica de pesca continental cuesta 8,14 euros al año. Si vas a pescar trucha, hay un recargo de 4,08 euros al año (obligatoria la licencia básica). Los recargos de medio auxiliar son de 15,61 euros al año con motor y 11,37 euros sin motor. La licencia interautonómica de pesca cuesta 25 euros al año. Fuente: tasas y precios públicos de pesca 2026 de la Junta de Andalucía."}},
-      {"@type":"Question","name":"¿Cuánto dura la licencia de pesca de Andalucía?","acceptedAnswer":{"@type":"Answer","text":"Las licencias y sus recargos pueden expedirse por 1, 3 o 5 años. La licencia interautonómica de pesca solo puede expedirse por un año. Comprueba siempre la fecha de caducidad de tu licencia."}},
-      {"@type":"Question","name":"¿A partir de qué edad hace falta licencia?","acceptedAnswer":{"@type":"Answer","text":"La Junta no pide examen ni curso a ningún solicitante. Los menores de 16 años tienen una bonificación del 50 % en la tasa de la licencia básica, pero esa bonificación no les exime de solicitarla. Si el solicitante es menor de 14 años, además del DNI hay que aportar la autorización y el DNI de su tutor legal."}},
-      {"@type":"Question","name":"¿La licencia de Andalucía vale en otras comunidades?","acceptedAnswer":{"@type":"Answer","text":"La licencia de pesca continental de Andalucía vale en las aguas continentales andaluzas. Desde 2026 existe además la licencia interautonómica de pesca (25 euros, un año, con la licencia básica y los recargos incluidos), fruto de un convenio entre Andalucía, Aragón, Castilla-La Mancha, Castilla y León, Madrid, la Comunitat Valenciana, Extremadura, Galicia, Asturias y Murcia."}},
-      {"@type":"Question","name":"¿Puedo sacar la licencia sin certificado digital?","acceptedAnswer":{"@type":"Answer","text":"Sí, pero el primer paso cambia. Con certificado digital se obtiene el NIR de forma telemática. Sin él, hay que solicitarlo en la Delegación Territorial de tu provincia, de forma presencial o mediante presentación electrónica general con copia del DNI. Con el NIR asignado, ya puedes obtener la licencia por internet, directamente o a través de un representante."}},
-      {"@type":"Question","name":"¿Necesito permiso para pescar en un coto?","acceptedAnswer":{"@type":"Answer","text":"Sí. Además de la licencia, en los cotos hay que sacar el permiso del propio coto. En los cotos de trucha común sin muerte gestionados por la Consejería, el permiso cuesta 5,77 euros en 2026."}},
-      {"@type":"Question","name":"¿La licencia continental sirve para pescar en el mar?","acceptedAnswer":{"@type":"Answer","text":"No. La pesca marítima de recreo (desde playa, desde embarcación o subacuática) no forma parte de la licencia continental y se tramita aparte con la licencia de pesca marítima de recreo de la Junta de Andalucía."}}
-    ]}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Licencia de pesca en Andalucía",
+          "item": "https://fishzone.es/licencia-de-pesca-en-andalucia.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Licencia de pesca Andalucía 2026: 8,14 € y cómo sacarla",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-06-20",
+      "dateModified": "2026-12-07",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/licencia-de-pesca-en-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es obligatoria la licencia de pesca en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Para pescar en aguas continentales de Andalucía (ríos, arroyos, embalses y lagunas) necesitas la licencia de pesca continental de la Junta de Andalucía. No hace falta examen ni curso previo: basta con estar inscrito en el Registro Andaluz de Caza y Pesca Continental y tener un NIR (Número de Identificación Registral)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la licencia de pesca en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En 2026, la licencia básica de pesca continental cuesta 8,14 euros al año. Si vas a pescar trucha, hay un recargo de 4,08 euros al año (obligatoria la licencia básica). Los recargos de medio auxiliar son de 15,61 euros al año con motor y 11,37 euros sin motor. La licencia interautonómica de pesca cuesta 25 euros al año. Fuente: tasas y precios públicos de pesca 2026 de la Junta de Andalucía."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura la licencia de pesca de Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las licencias y sus recargos pueden expedirse por 1, 3 o 5 años. La licencia interautonómica de pesca solo puede expedirse por un año. Comprueba siempre la fecha de caducidad de tu licencia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿A partir de qué edad hace falta licencia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La Junta no pide examen ni curso a ningún solicitante. Los menores de 16 años tienen una bonificación del 50 % en la tasa de la licencia básica, pero esa bonificación no les exime de solicitarla. Si el solicitante es menor de 14 años, además del DNI hay que aportar la autorización y el DNI de su tutor legal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La licencia de Andalucía vale en otras comunidades?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La licencia de pesca continental de Andalucía vale en las aguas continentales andaluzas. Desde 2026 existe además la licencia interautonómica de pesca (25 euros, un año, con la licencia básica y los recargos incluidos), fruto de un convenio entre Andalucía, Aragón, Castilla-La Mancha, Castilla y León, Madrid, la Comunitat Valenciana, Extremadura, Galicia, Asturias y Murcia."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo sacar la licencia sin certificado digital?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, pero el primer paso cambia. Con certificado digital se obtiene el NIR de forma telemática. Sin él, hay que solicitarlo en la Delegación Territorial de tu provincia, de forma presencial o mediante presentación electrónica general con copia del DNI. Con el NIR asignado, ya puedes obtener la licencia por internet, directamente o a través de un representante."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito permiso para pescar en un coto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Además de la licencia, en los cotos hay que sacar el permiso del propio coto. En los cotos de trucha común sin muerte gestionados por la Consejería, el permiso cuesta 5,77 euros en 2026."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿La licencia continental sirve para pescar en el mar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La pesca marítima de recreo (desde playa, desde embarcación o subacuática) no forma parte de la licencia continental y se tramita aparte con la licencia de pesca marítima de recreo de la Junta de Andalucía."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
+    }
   ]
 }
 </script>
@@ -81,7 +191,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="galeria"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

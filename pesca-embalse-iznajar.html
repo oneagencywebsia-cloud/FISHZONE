@@ -49,106 +49,123 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Embalses de Andalucía",
+          "item": "https://fishzone.es/embalses-de-andalucia.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pesca en Iznájar",
+          "item": "https://fishzone.es/pesca-embalse-iznajar.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Embalses de Andalucía",
-     "item": "https://fishzone.es/embalses-de-andalucia.html"
+      "@type": "Article",
+      "headline": "Pesca en el embalse de Iznájar: tramos y normas (2026)",
+      "inLanguage": "es-ES",
+      "about": "Pesca deportiva en el embalse de Iznájar",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/pesca-embalse-iznajar.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
     },
     {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Pesca en Iznájar",
-     "item": "https://fishzone.es/pesca-embalse-iznajar.html"
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede pescar en el embalse de Iznájar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo en siete tramos habilitados de la orilla y, con autorización de navegación, desde embarcación, solo en los 150 m de agua frente a ellos. Los tramos 4 y 5 quedan cerrados cuando el embalse está por debajo del 65 % de su capacidad."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar de noche en Iznájar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. En Iznájar solo se puede pescar desde la salida hasta la puesta del sol; la pesca nocturna está prohibida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pueden usar boilies o pellets en Iznájar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. En Iznájar están prohibidos el cebado y el uso de pellets y boilies, salvo en entrenamientos y competiciones oficiales de la Federación Andaluza. Para ciprínidos se permiten cebos vegetales, masilla y, excepcionalmente, asticot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hay que hacer si pico un siluro en Iznájar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todo siluro capturado debe sacrificarse: es una especie exótica invasora y no se puede devolver al agua."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo pescar en Iznájar desde un kayak o una barca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo con matrícula confinada o autorización excepcional, y únicamente en los 150 m de agua frente a los tramos habilitados. Además, el material debe desinfectarse por el mejillón cebra."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca en el embalse de Iznájar: tramos y normas (2026)",
-   "inLanguage": "es-ES",
-   "about": "Pesca deportiva en el embalse de Iznájar",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-11-15",
-   "dateModified": "2026-11-15",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": "https://fishzone.es/og-image.jpg",
-   "mainEntityOfPage": "https://fishzone.es/pesca-embalse-iznajar.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Dónde se puede pescar en el embalse de Iznájar?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Solo en siete tramos habilitados de la orilla y, con autorización de navegación, desde embarcación, solo en los 150 m de agua frente a ellos. Los tramos 4 y 5 quedan cerrados cuando el embalse está por debajo del 65 % de su capacidad."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede pescar de noche en Iznájar?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. En Iznájar solo se puede pescar desde la salida hasta la puesta del sol; la pesca nocturna está prohibida."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se pueden usar boilies o pellets en Iznájar?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. En Iznájar están prohibidos el cebado y el uso de pellets y boilies, salvo en entrenamientos y competiciones oficiales de la Federación Andaluza. Para ciprínidos se permiten cebos vegetales, masilla y, excepcionalmente, asticot."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué hay que hacer si pico un siluro en Iznájar?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Todo siluro capturado debe sacrificarse: es una especie exótica invasora y no se puede devolver al agua."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Puedo pescar en Iznájar desde un kayak o una barca?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Solo con matrícula confinada o autorización excepcional, y únicamente en los 150 m de agua frente a los tramos habilitados. Además, el material debe desinfectarse por el mejillón cebra."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -157,7 +174,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

@@ -49,101 +49,118 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Licencia interautonómica de pesca",
+          "item": "https://fishzone.es/licencia-interautonomica-pesca.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Licencia interautonómica de pesca",
-     "item": "https://fishzone.es/licencia-interautonomica-pesca.html"
+      "@type": "Article",
+      "headline": "Licencia interautonómica de pesca en Andalucía: precio, duración y qué incluye",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": [
+        "https://fishzone.es/og-image.jpg"
+      ],
+      "mainEntityOfPage": "https://fishzone.es/licencia-interautonomica-pesca.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta la licencia interautonómica de pesca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cuesta 25 euros al año, según las tasas de pesca de 2026 de la Junta de Andalucía. Incluye la licencia básica y los recargos de trucha y de medio auxiliar con y sin motor."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto dura la licencia interautonómica de pesca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo se puede expedir por un año. El resto de licencias de pesca continental pueden pedirse por 1, 3 o 5 años."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Incluye la licencia de trucha y la de embarcación?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Según la Junta, incluye la licencia básica y los recargos de pesca de trucha, de medio auxiliar con motor y de medio auxiliar sin motor, sin pago adicional."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se aplican los descuentos o la gratuidad para mayores de 65?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La Junta indica que las exenciones y bonificaciones no se aplican a la tarifa de la licencia interautonómica."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Vale para pescar en el mar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es una licencia de pesca continental. Para pescar en el mar hace falta la licencia de pesca marítima de recreo."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Licencia interautonómica de pesca en Andalucía: precio, duración y qué incluye",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-12-14",
-   "dateModified": "2026-12-14",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": [
-    "https://fishzone.es/og-image.jpg"
-   ],
-   "mainEntityOfPage": "https://fishzone.es/licencia-interautonomica-pesca.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Cuánto cuesta la licencia interautonómica de pesca?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Cuesta 25 euros al año, según las tasas de pesca de 2026 de la Junta de Andalucía. Incluye la licencia básica y los recargos de trucha y de medio auxiliar con y sin motor."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuánto dura la licencia interautonómica de pesca?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Solo se puede expedir por un año. El resto de licencias de pesca continental pueden pedirse por 1, 3 o 5 años."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Incluye la licencia de trucha y la de embarcación?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí. Según la Junta, incluye la licencia básica y los recargos de pesca de trucha, de medio auxiliar con motor y de medio auxiliar sin motor, sin pago adicional."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se aplican los descuentos o la gratuidad para mayores de 65?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. La Junta indica que las exenciones y bonificaciones no se aplican a la tarifa de la licencia interautonómica."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Vale para pescar en el mar?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Es una licencia de pesca continental. Para pescar en el mar hace falta la licencia de pesca marítima de recreo."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -152,7 +169,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

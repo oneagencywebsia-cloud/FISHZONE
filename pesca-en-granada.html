@@ -49,100 +49,117 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pesca en Granada",
+          "item": "https://fishzone.es/pesca-en-granada.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Pesca en Granada",
-     "item": "https://fishzone.es/pesca-en-granada.html"
+      "@type": "Article",
+      "headline": "Pesca en Granada: cotos de trucha y refugios (2026)",
+      "inLanguage": "es-ES",
+      "about": "Pesca deportiva continental en la provincia de Granada",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/pesca-en-granada.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede pescar trucha en Granada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En los ocho cotos de trucha común del Anexo I de la Orden de 2023 (Castril, El Portillo, Fardes, Genil I, Genil II, Trevélez, Alhama y Guadalfeo), siempre en captura y suelta y con cebos artificiales sin muerte. La trucha arco iris solo se pesca en cuatro cotos: embalse de San Clemente, Genazar y los dos tramos del río Frío."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar en Sierra Nevada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo fuera de los refugios. La mayoría de los ríos de Sierra Nevada, como Poqueira, Trevélez, Dílar o Monachil, son refugio de pesca en los tramos incluidos en el Parque Nacional, y en un refugio la pesca está prohibida de forma permanente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué cebos se pueden usar en los cotos de trucha del Genil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En los cotos Genil I y Genil II solo se permiten moscas artificiales provistas de un solo anzuelo sin flecha. En el resto de cotos de trucha común se usan cebos artificiales sin muerte con un solo anzuelo sin flecha."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay mejillón cebra en los embalses de Granada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La Orden de 2023 recoge Bermejales, Colomera y Cubillas, además del tramo del Genil entre el Cacín y el embalse de Iznájar. Se pesca desde la orilla en los tramos autorizados, sin meterse en el agua y desinfectando el equipo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hace falta licencia para pescar en Granada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La licencia de pesca continental de la Junta de Andalucía es obligatoria en toda la comunidad (8,14 € al año en 2026). Para trucha se añade el recargo de 4,08 € y, en los cotos, el permiso del coto."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca en Granada: cotos de trucha y refugios (2026)",
-   "inLanguage": "es-ES",
-   "about": "Pesca deportiva continental en la provincia de Granada",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-11-15",
-   "dateModified": "2026-11-15",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": "https://fishzone.es/og-image.jpg",
-   "mainEntityOfPage": "https://fishzone.es/pesca-en-granada.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Dónde se puede pescar trucha en Granada?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En los ocho cotos de trucha común del Anexo I de la Orden de 2023 (Castril, El Portillo, Fardes, Genil I, Genil II, Trevélez, Alhama y Guadalfeo), siempre en captura y suelta y con cebos artificiales sin muerte. La trucha arco iris solo se pesca en cuatro cotos: embalse de San Clemente, Genazar y los dos tramos del río Frío."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede pescar en Sierra Nevada?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Solo fuera de los refugios. La mayoría de los ríos de Sierra Nevada, como Poqueira, Trevélez, Dílar o Monachil, son refugio de pesca en los tramos incluidos en el Parque Nacional, y en un refugio la pesca está prohibida de forma permanente."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué cebos se pueden usar en los cotos de trucha del Genil?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En los cotos Genil I y Genil II solo se permiten moscas artificiales provistas de un solo anzuelo sin flecha. En el resto de cotos de trucha común se usan cebos artificiales sin muerte con un solo anzuelo sin flecha."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Hay mejillón cebra en los embalses de Granada?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí. La Orden de 2023 recoge Bermejales, Colomera y Cubillas, además del tramo del Genil entre el Cacín y el embalse de Iznájar. Se pesca desde la orilla en los tramos autorizados, sin meterse en el agua y desinfectando el equipo."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Hace falta licencia para pescar en Granada?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí. La licencia de pesca continental de la Junta de Andalucía es obligatoria en toda la comunidad (8,14 € al año en 2026). Para trucha se añade el recargo de 4,08 € y, en los cotos, el permiso del coto."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -151,7 +168,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

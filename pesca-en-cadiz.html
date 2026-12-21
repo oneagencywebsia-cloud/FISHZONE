@@ -49,100 +49,117 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pesca en Cádiz",
+          "item": "https://fishzone.es/pesca-en-cadiz.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Pesca en Cádiz",
-     "item": "https://fishzone.es/pesca-en-cadiz.html"
+      "@type": "Article",
+      "headline": "Pesca en Cádiz: embalses, mejillón cebra y costa (2026)",
+      "inLanguage": "es-ES",
+      "about": "Pesca deportiva continental en la provincia de Cádiz",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-11-15",
+      "dateModified": "2026-11-15",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/pesca-en-cadiz.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Hay mejillón cebra en los embalses de Cádiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La Orden de 2023 aplica las medidas por mejillón cebra a Zahara-El Gastor, Arcos, Bornos, Los Hurones y Guadalcacín II. Se pesca desde la orilla en los tramos autorizados, de sol a sol, sin meterse en el agua y con el equipo desinfectado."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar trucha en Cádiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El río Majaceite es agua truchera hasta Los Hurones, pero la Orden no declara ningún coto de trucha en la provincia de Cádiz y su cabecera, de Benamahoma al arroyo de la Almaja, es refugio de pesca."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar en las lagunas de Cádiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Las lagunas de Medina, Los Tollos, Comisario, Taraje, Geli y el resto de lagunas del Anexo IV, además de varios arroyos gaditanos, están declaradas refugio de pesca y la actividad está prohibida de forma permanente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar en barca en los embalses gaditanos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con mejillón cebra, el uso de embarcación u otros medios flotantes queda sujeto a la autorización de la Administración competente en navegación. Además necesitas inscribir el medio auxiliar y pagar su tasa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué licencia necesito para pescar en Cádiz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En los embalses y ríos, la licencia de pesca continental de la Junta (8,14 € al año en 2026). Para pescar en el mar desde la playa, una embarcación o bajo el agua, la licencia de pesca marítima de recreo."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca en Cádiz: embalses, mejillón cebra y costa (2026)",
-   "inLanguage": "es-ES",
-   "about": "Pesca deportiva continental en la provincia de Cádiz",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-11-15",
-   "dateModified": "2026-11-15",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": "https://fishzone.es/og-image.jpg",
-   "mainEntityOfPage": "https://fishzone.es/pesca-en-cadiz.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Hay mejillón cebra en los embalses de Cádiz?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí. La Orden de 2023 aplica las medidas por mejillón cebra a Zahara-El Gastor, Arcos, Bornos, Los Hurones y Guadalcacín II. Se pesca desde la orilla en los tramos autorizados, de sol a sol, sin meterse en el agua y con el equipo desinfectado."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede pescar trucha en Cádiz?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. El río Majaceite es agua truchera hasta Los Hurones, pero la Orden no declara ningún coto de trucha en la provincia de Cádiz y su cabecera, de Benamahoma al arroyo de la Almaja, es refugio de pesca."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede pescar en las lagunas de Cádiz?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Las lagunas de Medina, Los Tollos, Comisario, Taraje, Geli y el resto de lagunas del Anexo IV, además de varios arroyos gaditanos, están declaradas refugio de pesca y la actividad está prohibida de forma permanente."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede pescar en barca en los embalses gaditanos?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Con mejillón cebra, el uso de embarcación u otros medios flotantes queda sujeto a la autorización de la Administración competente en navegación. Además necesitas inscribir el medio auxiliar y pagar su tasa."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué licencia necesito para pescar en Cádiz?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En los embalses y ríos, la licencia de pesca continental de la Junta (8,14 € al año en 2026). Para pescar en el mar desde la playa, una embarcación o bajo el agua, la licencia de pesca marítima de recreo."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -151,7 +168,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

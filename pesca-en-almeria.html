@@ -49,106 +49,123 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dónde pescar en Andalucía",
+          "item": "https://fishzone.es/donde-pescar-en-andalucia.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Pesca en Almería",
+          "item": "https://fishzone.es/pesca-en-almeria.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Dónde pescar en Andalucía",
-     "item": "https://fishzone.es/donde-pescar-en-andalucia.html"
+      "@type": "Article",
+      "headline": "Pesca en Almería: coto Andarax, refugios y costa (2026)",
+      "inLanguage": "es-ES",
+      "about": "Pesca deportiva continental en la provincia de Almería",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-11-16",
+      "dateModified": "2026-11-16",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/pesca-en-almeria.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
     },
     {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Pesca en Almería",
-     "item": "https://fishzone.es/pesca-en-almeria.html"
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede pescar en Almería?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En el interior, la Orden de 2023 solo recoge en Almería el coto de pesca de trucha común Andarax (río Andarax, en Laujar de Andarax) y varias cuencas de aguas trucheras: Andarax y Adra. La pesca en el mar se rige por la licencia marítima de recreo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay coto de trucha en Almería?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, uno: el coto Andarax, en el río Andarax a su paso por Laujar de Andarax, entre la confluencia del barranco del Aguadero con el arroyo del Horcajo y el badén de la Adecuación Recreativa El Nacimiento. Los cebos permitidos son artificiales sin muerte."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué ríos de Almería son refugio de pesca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El arroyo del Horcajo y el barranco del Aguadero con sus afluentes, y los tramos incluidos en el Parque Nacional de Sierra Nevada de los ríos Huéneja, Nacimiento, Ohanes, Paterna y Picena. En un refugio la pesca está prohibida de forma permanente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué licencia necesito para pescar en Almería?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En ríos y embalses, la licencia de pesca continental de la Junta (8,14 € al año en 2026; 4,08 € más si pescas trucha). Para pescar desde la playa, desde una embarcación o bajo el agua, la licencia de pesca marítima de recreo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde está la lista oficial de embalses de Almería?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La Orden de 2023 no incluye ningún embalse de Almería en sus anexos de cotos, refugios o medidas por mejillón cebra. Antes de pescar en uno, consulta el visor oficial de pesca continental y las resoluciones de la Junta."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca en Almería: coto Andarax, refugios y costa (2026)",
-   "inLanguage": "es-ES",
-   "about": "Pesca deportiva continental en la provincia de Almería",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-11-16",
-   "dateModified": "2026-11-16",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": "https://fishzone.es/og-image.jpg",
-   "mainEntityOfPage": "https://fishzone.es/pesca-en-almeria.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Dónde se puede pescar en Almería?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En el interior, la Orden de 2023 solo recoge en Almería el coto de pesca de trucha común Andarax (río Andarax, en Laujar de Andarax) y varias cuencas de aguas trucheras: Andarax y Adra. La pesca en el mar se rige por la licencia marítima de recreo."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Hay coto de trucha en Almería?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí, uno: el coto Andarax, en el río Andarax a su paso por Laujar de Andarax, entre la confluencia del barranco del Aguadero con el arroyo del Horcajo y el badén de la Adecuación Recreativa El Nacimiento. Los cebos permitidos son artificiales sin muerte."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué ríos de Almería son refugio de pesca?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "El arroyo del Horcajo y el barranco del Aguadero con sus afluentes, y los tramos incluidos en el Parque Nacional de Sierra Nevada de los ríos Huéneja, Nacimiento, Ohanes, Paterna y Picena. En un refugio la pesca está prohibida de forma permanente."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué licencia necesito para pescar en Almería?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En ríos y embalses, la licencia de pesca continental de la Junta (8,14 € al año en 2026; 4,08 € más si pescas trucha). Para pescar desde la playa, desde una embarcación o bajo el agua, la licencia de pesca marítima de recreo."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Dónde está la lista oficial de embalses de Almería?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "La Orden de 2023 no incluye ningún embalse de Almería en sus anexos de cotos, refugios o medidas por mejillón cebra. Antes de pescar en uno, consulta el visor oficial de pesca continental y las resoluciones de la Junta."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -157,7 +174,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

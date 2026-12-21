@@ -49,94 +49,111 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pesca del lucio",
+          "item": "https://fishzone.es/pesca-del-lucio-en-andalucia.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Pesca del lucio",
-     "item": "https://fishzone.es/pesca-del-lucio-en-andalucia.html"
+      "@type": "Article",
+      "headline": "Pesca del lucio en Andalucía: embalses autorizados y técnica",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-09-17",
+      "dateModified": "2026-11-11",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": [
+        "https://fishzone.es/img/lucio-l.webp",
+        "https://fishzone.es/og-image.jpg"
+      ],
+      "mainEntityOfPage": "https://fishzone.es/pesca-del-lucio-en-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿En qué embalses de Andalucía se puede pescar lucio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En Córdoba: Puente Nuevo, La Breña II y Guadalmellato. En Jaén: Guadalmena, La Fernandina, Giribaile, Zocueca y Rumblar. En Granada: Cubillas. Comprueba siempre la resolución vigente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué señuelo es mejor para el lucio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Jerkbaits suspending, cucharas grandes y vinilos de 15-20 cm. Cadencia irregular con pausas largas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la mejor época para pescar lucio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Otoño e invierno son las mejores ventanas; en primavera, durante la freza, también es muy agresivo cerca de la orilla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito líder especial para el lucio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, un líder de acero o fluorocarbono grueso (0,50 mm o más): sus dientes cortan la línea normal con facilidad."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca del lucio en Andalucía: embalses autorizados y técnica",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-09-17",
-   "dateModified": "2026-11-11",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": [
-    "https://fishzone.es/img/lucio-l.webp",
-    "https://fishzone.es/og-image.jpg"
-   ],
-   "mainEntityOfPage": "https://fishzone.es/pesca-del-lucio-en-andalucia.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿En qué embalses de Andalucía se puede pescar lucio?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En Córdoba: Puente Nuevo, La Breña II y Guadalmellato. En Jaén: Guadalmena, La Fernandina, Giribaile, Zocueca y Rumblar. En Granada: Cubillas. Comprueba siempre la resolución vigente."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué señuelo es mejor para el lucio?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Jerkbaits suspending, cucharas grandes y vinilos de 15-20 cm. Cadencia irregular con pausas largas."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuál es la mejor época para pescar lucio?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Otoño e invierno son las mejores ventanas; en primavera, durante la freza, también es muy agresivo cerca de la orilla."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Necesito líder especial para el lucio?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí, un líder de acero o fluorocarbono grueso (0,50 mm o más): sus dientes cortan la línea normal con facilidad."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -145,7 +162,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="embalses"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

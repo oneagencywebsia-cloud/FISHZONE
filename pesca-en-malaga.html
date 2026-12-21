@@ -49,26 +49,116 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Inicio","item":"https://fishzone.es/"},
-      {"@type":"ListItem","position":2,"name":"Pesca en Málaga","item":"https://fishzone.es/pesca-en-malaga.html"}
-    ]},
-    {"@type":"Article","headline":"Pesca en Málaga: embalses, normas, refugios de pesca y licencia","inLanguage":"es-ES","about":"Pesca deportiva continental en la provincia de Málaga","author":{"@type":"Organization","name":"FishZone","url":"https://fishzone.es/sobre-fishzone.html"},"datePublished":"2026-11-11","dateModified":"2026-11-11","publisher":{"@type":"Organization","name":"FishZone","logo":{"@type":"ImageObject","url":"https://fishzone.es/logotipo-512-v3.webp"}},"image":"https://fishzone.es/og-image.jpg","mainEntityOfPage":"https://fishzone.es/pesca-en-malaga.html"},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"¿Dónde se puede pescar en la provincia de Málaga?","acceptedAnswer":{"@type":"Answer","text":"Los embalses de referencia son los del Guadalhorce (Conde de Guadalhorce, Guadalhorce y Guadalteba), La Viñuela y La Concepción. En los del Guadalhorce y en La Viñuela hay mejillón cebra, así que la pesca se hace desde la orilla, en los tramos autorizados y con desinfección del equipo. Los tramos declarados refugio de pesca están cerrados todo el año."}},
-      {"@type":"Question","name":"¿Se puede pescar trucha en Málaga?","acceptedAnswer":{"@type":"Answer","text":"No. La Orden de 13 de enero de 2023 solo permite pescar trucha común en los cotos y aguas trucheras de sus anexos, y ninguno está en la provincia de Málaga. Los cotos de trucha arco iris están en Granada y Jaén. Una trucha arco iris capturada fuera de esos cotos debe sacrificarse y no puede devolverse al agua."}},
-      {"@type":"Question","name":"¿Se puede pescar en barca en los embalses del Guadalhorce?","acceptedAnswer":{"@type":"Answer","text":"Por la presencia de mejillón cebra, la norma general es la pesca desde la orilla en los tramos autorizados. El uso de embarcación u otros medios flotantes queda sujeto a la autorización de la Administración competente en navegación. No puedes meterte en el agua y el equipo debe desinfectarse después."}},
-      {"@type":"Question","name":"¿Se puede pescar en el río Genal o en el Guadalevín?","acceptedAnswer":{"@type":"Answer","text":"Solo fuera de los tramos declarados refugio de pesca. El Genal es refugio desde su nacimiento hasta su confluencia con el río Seco, y el Guadalevín desde su nacimiento hasta la carretera de San Pedro de Alcántara. En un refugio la pesca está prohibida de forma permanente."}},
-      {"@type":"Question","name":"¿Hace falta licencia para pescar en Málaga?","acceptedAnswer":{"@type":"Answer","text":"Sí. La licencia de pesca continental de la Junta de Andalucía es obligatoria en toda la comunidad, incluida la provincia de Málaga (8,14 € al año en 2026, con validez de 1, 3 o 5 años). Para pescar en el mar hace falta otra licencia, la de pesca marítima de recreo."}}
-    ]}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pesca en Málaga",
+          "item": "https://fishzone.es/pesca-en-malaga.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Pesca en Málaga: embalses, normas y refugios (2026)",
+      "inLanguage": "es-ES",
+      "about": "Pesca deportiva continental en la provincia de Málaga",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-11-11",
+      "dateModified": "2026-11-11",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/pesca-en-malaga.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede pescar en la provincia de Málaga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Los embalses de referencia son los del Guadalhorce (Conde de Guadalhorce, Guadalhorce y Guadalteba), La Viñuela y La Concepción. En los del Guadalhorce y en La Viñuela hay mejillón cebra, así que la pesca se hace desde la orilla, en los tramos autorizados y con desinfección del equipo. Los tramos declarados refugio de pesca están cerrados todo el año."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar trucha en Málaga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La Orden de 13 de enero de 2023 solo permite pescar trucha común en los cotos y aguas trucheras de sus anexos, y ninguno está en la provincia de Málaga. Los cotos de trucha arco iris están en Granada y Jaén. Una trucha arco iris capturada fuera de esos cotos debe sacrificarse y no puede devolverse al agua."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar en barca en los embalses del Guadalhorce?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Por la presencia de mejillón cebra, la norma general es la pesca desde la orilla en los tramos autorizados. El uso de embarcación u otros medios flotantes queda sujeto a la autorización de la Administración competente en navegación. No puedes meterte en el agua y el equipo debe desinfectarse después."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar en el río Genal o en el Guadalevín?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Solo fuera de los tramos declarados refugio de pesca. El Genal es refugio desde su nacimiento hasta su confluencia con el río Seco, y el Guadalevín desde su nacimiento hasta la carretera de San Pedro de Alcántara. En un refugio la pesca está prohibida de forma permanente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hace falta licencia para pescar en Málaga?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La licencia de pesca continental de la Junta de Andalucía es obligatoria en toda la comunidad, incluida la provincia de Málaga (8,14 € al año en 2026, con validez de 1, 3 o 5 años). Para pescar en el mar hace falta otra licencia, la de pesca marítima de recreo."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
+    }
   ]
 }
 </script>
@@ -78,7 +168,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

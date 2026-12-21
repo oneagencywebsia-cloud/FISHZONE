@@ -187,7 +187,7 @@
             "name": "¿Cuáles son los mejores embalses para pescar carpa en Andalucía?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "El embalse de Iznájar (Córdoba-Granada) es el mayor de Andalucía, pero solo se pesca en siete tramos habilitados y con restricciones. Tienen black bass autorizado, entre otros, Puente Nuevo, Guadalmellato y Yeguas; La Breña II ofrece además lucio y carpa. Malpasillo, Cordobilla y casi todo Bembézar son refugios de pesca."
+              "text": "La carpa se puede pescar en casi todas las masas de agua de Andalucía, salvo los cursos altos y fríos. Entre los embalses destacan La Breña II (Córdoba), con lucio, black bass y carpa, y Rules (Granada), conocido por su carpa. Iznájar, el mayor de Andalucía, solo permite pescar en siete tramos habilitados y prohíbe boilies, pellets y cebado. Malpasillo y Cordobilla son refugios de pesca y Bembézar solo se pesca en 1,5 km junto a la presa. Comprueba siempre la normativa vigente."
             }
           },
           {
@@ -781,6 +781,22 @@ html,body,body *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/
 a,a *,button,button *,summary,.quick-card,.quick-card *,.nav-cat,.nav-cat *,.card,#back-top,.nav-logo,.nav-logo *,.hero-cta,.hero-cta *,[role=button],[onclick],input[type=submit],label{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='15' fill='none' stroke='%23c9a84c' stroke-opacity='.8' stroke-width='2'/%3E%3Ccircle cx='20' cy='20' r='6' fill='%23c9a84c'/%3E%3C/svg%3E") 20 20,pointer !important}
 #cursor-dot,#cursor-ring{display:none !important}
 }
+</style>
+<style id="fz-faq">
+/* Preguntas frecuentes de la portada: mismo contenido que el FAQPage del JSON-LD. */
+#faq .faq-list{max-width:860px}
+#faq .faq-item{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:0 1.25rem;margin:.65rem 0;transition:border-color .2s ease}
+#faq .faq-item:hover,#faq .faq-item[open]{border-color:var(--border-hi)}
+#faq .faq-item summary{position:relative;cursor:pointer;list-style:none;padding:1.05rem 0 1.05rem 1.75rem;font-weight:600;color:var(--white);line-height:1.5}
+#faq .faq-item summary::-webkit-details-marker{display:none}
+#faq .faq-item summary::before{content:"+";position:absolute;left:0;top:1.05rem;width:1.1rem;text-align:center;color:var(--gold);font-weight:700}
+#faq .faq-item[open] summary::before{content:"\2013"}
+#faq .faq-item summary:focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
+#faq .faq-a{padding:.1rem 0 1.15rem 1.75rem;border-top:1px solid rgba(255,255,255,.06)}
+#faq .faq-a p{color:#b9c6da;font-size:.97rem;line-height:1.75;margin:.85rem 0 .7rem}
+#faq .faq-more{display:inline-block;color:var(--gold);font-weight:600;font-size:.9rem;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+#faq .faq-more:hover{color:var(--gold-soft)}
+@media (max-width:480px){#faq .faq-item{padding:0 1rem}#faq .faq-item summary,#faq .faq-a{padding-left:1.5rem}}
 </style>
 </head>
 <body class="intro-active">
@@ -1737,7 +1753,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span style="width:7px;height:7px;background:#25D366;border-radius:50%;animation:pulse 1.5s infinite"></span>
       <span style="color:#25D366;font-size:.7rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase">Comunidad activa</span>
     </div>
-    <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,6vw,3.2rem);color:#fff;margin:0 0 .6rem;line-height:1.1">Pesca con los mejores.<br><span style="color:#25D366">Gratis.</span></h2>
+    <h2 style="font-family:'Bebas Neue',sans-serif;font-size:clamp(2rem,6vw,3.2rem);color:#fff;margin:0 0 .6rem;line-height:1.1">Pesca con los mejores. <br><span style="color:#25D366">Gratis.</span></h2>
     <p style="color:rgba(180,200,220,.75);font-size:1rem;margin:0 0 2rem;line-height:1.6">Únete gratis y recibe spots, cambios de normativa, cebos por temporada y avisos útiles para pescar mejor en Andalucía. Sin spam.</p>
     <a href="https://chat.whatsapp.com/Cn9MtWiwwnvDSQU1Wx3j5s" target="_blank" rel="noopener" class="fz-wa-btn">
       <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" viewBox="0 0 24 24" style="flex-shrink:0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.127.557 4.126 1.533 5.86L.057 23.428a.75.75 0 0 0 .915.915l5.568-1.476A11.943 11.943 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22a9.944 9.944 0 0 1-5.072-1.384l-.364-.216-3.763.998.998-3.763-.216-.364A9.944 9.944 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
@@ -2897,6 +2913,54 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="camp-item"><strong>Respetar riberas</strong>No pisar vegetación acuática, no molestar nidos. El ecosistema es el hábitat del pez.</div>
         <div class="camp-item"><strong>Reportar infestaciones</strong>Señalar presencia de especies invasoras (cangrejo americano, siluro) a guardas fluviales.</div>
       </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-titulo">
+  <div class="container">
+    <div class="fade-in">
+      <div class="tag">Preguntas frecuentes</div>
+      <h2 class="section-title" id="faq-titulo">Dudas habituales sobre pesca en Andalucía</h2>
+      <div class="gold-line"></div>
+      <p class="section-sub">Respuestas directas a lo que más nos preguntan. Cada una enlaza a la guía completa.</p>
+    </div>
+    <div class="faq-list fade-in">
+      <details class="faq-item" open>
+        <summary>¿Hace falta licencia para pescar en Andalucía?</summary>
+        <div class="faq-a">
+          <p>Sí. Para pescar en aguas continentales de Andalucía hace falta licencia de pesca continental (8,14 € al año en 2026), con validez de 1, 3 o 5 años desde su expedición. Se tramita online con NIR y certificado digital o en las Delegaciones de la Junta. La pesca marítima recreativa tiene su propia licencia.</p>
+          <a class="faq-more" href="/licencia-de-pesca-en-andalucia.html">Guía de la licencia de pesca &rarr;</a>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cuándo es la veda de la trucha en Andalucía?</summary>
+        <div class="faq-a">
+          <p>Con carácter general, el periodo hábil de la trucha común va del 1 de mayo al 15 de octubre (Orden de 13 de enero de 2023) y solo se puede pescar en los cotos de trucha y en las aguas trucheras habilitadas. Es captura y suelta obligatoria, con cebo artificial sin muerte y un solo anzuelo sin arponcillo. Comprueba siempre la orden y las resoluciones vigentes del coto.</p>
+          <a class="faq-more" href="/normativa-pesca-continental-andalucia.html">Periodos hábiles y tallas &rarr;</a>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cuál es el mejor cebo para la dorada?</summary>
+        <div class="faq-a">
+          <p>El mejillón vivo recién abierto es el cebo rey para la dorada y normalmente supera a cualquier otro. En meses fríos también funcionan muy bien la navaja y el calamar. Muerde mejor con bajamar y en aguas cálidas de 18 a 26 °C.</p>
+          <a class="faq-more" href="/pesca-dorada-andalucia.html">Guía de pesca de la dorada &rarr;</a>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Cuáles son los mejores embalses para pescar carpa en Andalucía?</summary>
+        <div class="faq-a">
+          <p>La carpa se puede pescar en casi todas las masas de agua de Andalucía, salvo los cursos altos y fríos. Entre los embalses destacan La Breña II (Córdoba), con lucio, black bass y carpa, y Rules (Granada), conocido por su carpa. Iznájar, el mayor de Andalucía, solo permite pescar en siete tramos habilitados y prohíbe boilies, pellets y cebado. Malpasillo y Cordobilla son refugios de pesca y Bembézar solo se pesca en 1,5 km junto a la presa. Comprueba siempre la normativa vigente.</p>
+          <a class="faq-more" href="/embalses-de-andalucia.html">Embalse a embalse &rarr;</a>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>¿Qué montaje se usa para carpfishing?</summary>
+        <div class="faq-a">
+          <p>El montaje básico y más importante del carpfishing es el Hair Rig, donde el cebo cuelga de un pelo separado del anzuelo. Para fondos difíciles se usa el Chod Rig y para pescar a media agua el Zig Rig.</p>
+          <a class="faq-more" href="/montajes-carpfishing.html">Montajes de carpfishing &rarr;</a>
+        </div>
+      </details>
     </div>
   </div>
 </section>

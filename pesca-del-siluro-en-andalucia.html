@@ -49,123 +49,140 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pesca del siluro en Andalucía",
+          "item": "https://fishzone.es/pesca-del-siluro-en-andalucia.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Pesca del siluro en Andalucía",
-     "item": "https://fishzone.es/pesca-del-siluro-en-andalucia.html"
+      "@type": "Article",
+      "headline": "Siluro en Andalucía: qué es, tamaño y si se puede pescar",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-06-22",
+      "dateModified": "2026-12-18",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/pesca-del-siluro-en-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es el siluro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El siluro (Silurus glanis) es el pez de agua dulce más grande de Europa, un superdepredador introducido en España. En Andalucía es una especie exótica invasora: no se puede pescar y, si se captura de forma fortuita, debe sacrificarse y no devolverse al agua."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto mide y pesa un siluro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según el Ministerio para la Transición Ecológica, suele alcanzar los 2,5 m de longitud total y más de 100 kg de peso. Es el pez de agua dulce más grande de Europa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es peligroso el siluro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Las fichas oficiales consultadas (Ministerio para la Transición Ecológica) lo tratan como un problema ecológico por su impacto sobre las especies autóctonas, no como un riesgo para las personas. Aun así, es un animal grande y fuerte: manéjalo con cuidado si te pica uno por accidente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Desde cuándo hay siluros en España?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fue introducido en la cuenca del Ebro en 1974, según el Ministerio para la Transición Ecológica, y desde entonces se ha extendido a otros ríos y embalses."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar siluro en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Es una especie exótica invasora que no figura entre las pescables y su pesca está prohibida según la Junta (Orden de 13 de enero de 2023)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué hago si pesco un siluro por accidente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No lo devuelvas al agua: debe ser sacrificado. Tampoco lo traslades vivo a otra masa de agua."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué está prohibido pescar el siluro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Porque es un gran depredador introducido que altera el equilibrio de los ecosistemas y presiona a las especies autóctonas. La normativa lo considera no susceptible de aprovechamiento piscícola."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar en el embalse de Iznájar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, con restricciones adicionales por la presencia de siluro y mejillón cebra. Consulta el Anexo V de la Orden y las resoluciones vigentes antes de ir."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Siluro en Andalucía: qué es, tamaño y si se puede pescar",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-06-22",
-   "dateModified": "2026-12-18",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": "https://fishzone.es/og-image.jpg",
-   "mainEntityOfPage": "https://fishzone.es/pesca-del-siluro-en-andalucia.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Qué es el siluro?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "El siluro (Silurus glanis) es el pez de agua dulce más grande de Europa, un superdepredador introducido en España. En Andalucía es una especie exótica invasora: no se puede pescar y, si se captura de forma fortuita, debe sacrificarse y no devolverse al agua."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuánto mide y pesa un siluro?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Según el Ministerio para la Transición Ecológica, suele alcanzar los 2,5 m de longitud total y más de 100 kg de peso. Es el pez de agua dulce más grande de Europa."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Es peligroso el siluro?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Las fichas oficiales consultadas (Ministerio para la Transición Ecológica) lo tratan como un problema ecológico por su impacto sobre las especies autóctonas, no como un riesgo para las personas. Aun así, es un animal grande y fuerte: manéjalo con cuidado si te pica uno por accidente."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Desde cuándo hay siluros en España?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Fue introducido en la cuenca del Ebro en 1974, según el Ministerio para la Transición Ecológica, y desde entonces se ha extendido a otros ríos y embalses."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede pescar siluro en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Es una especie exótica invasora que no figura entre las pescables y su pesca está prohibida según la Junta (Orden de 13 de enero de 2023)."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué hago si pesco un siluro por accidente?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No lo devuelvas al agua: debe ser sacrificado. Tampoco lo traslades vivo a otra masa de agua."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Por qué está prohibido pescar el siluro?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Porque es un gran depredador introducido que altera el equilibrio de los ecosistemas y presiona a las especies autóctonas. La normativa lo considera no susceptible de aprovechamiento piscícola."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede pescar en el embalse de Iznájar?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí, con restricciones adicionales por la presencia de siluro y mejillón cebra. Consulta el Anexo V de la Orden y las resoluciones vigentes antes de ir."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -174,7 +191,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="embalses"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

@@ -8,7 +8,7 @@ const { SPECIES, SPECIES_BY_ID, PROVINCES } = require('./species');
 
 const HEAD = fs.readFileSync(path.join(__dirname, 'shell-head.html'), 'utf8');
 const TAIL = fs.readFileSync(path.join(__dirname, 'shell-tail.html'), 'utf8');
-const CSS_V = { guia: '20261125', ios: '20261012', scenes: '20261011', capturas: '20261101' };
+const CSS_V = { guia: '20261221', ios: '20261012', scenes: '20261011', capturas: '20261101' };
 const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const fmtDate = t => { const d = new Date(t); return d.getUTCDate() + ' ' + MONTHS[d.getUTCMonth()] + ' ' + d.getUTCFullYear(); };
 const isoDate = t => new Date(t).toISOString().slice(0, 10);
@@ -51,13 +51,12 @@ function layout(o) {
     '<meta name="description" content="' + esc(o.desc) + '" />\n' +
     '<meta name="robots" content="' + robots + '" />\n' + canonical +
     '<meta name="theme-color" content="#0a0f1e" />\n<link rel="icon" href="/favicon.ico" sizes="any" />\n<link rel="apple-touch-icon" href="/apple-touch-icon.png" />\n' + og +
-    '<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />\n<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n' +
-    '<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />\n' +
-    '<link rel="stylesheet" href="/guia.css?v=' + CSS_V.guia + '" /><link rel="stylesheet" href="/capturas.css?v=' + CSS_V.capturas + '" /><link rel="stylesheet" href="/ios.css?v=' + CSS_V.ios + '" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261026b" defer></script>\n' +
+    '<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />\n<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />\n' +
+    '<link rel="stylesheet" href="/guia.css?v=' + CSS_V.guia + '" /><link rel="stylesheet" href="/capturas.css?v=' + CSS_V.capturas + '" /><link rel="stylesheet" href="/ios.css?v=' + CSS_V.ios + '" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>\n' +
     (o.ld ? '<script type="application/ld+json">\n' + jsonLd(o.ld) + '\n</script>\n' : '') +
     '<link rel="stylesheet" href="/scenes.css?v=' + CSS_V.scenes + '" />\n</head>\n<body>\n' +
     '<div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>\n' +
-    '<nav class="gz-nav">\n  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />\n  <span class="brand">Fish<span>Zone</span></span></a>\n  <a class="home" href="/">← Inicio</a>\n</nav>\n' +
+    '<nav class="gz-nav">\n  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />\n  <span class="brand">Fish<span>Zone</span></span></a>\n  <a class="home" href="/">← Inicio</a>\n</nav>\n' +
     o.body + '\n' + TAIL;
 }
 
@@ -157,7 +156,7 @@ function gallery(ctx) {
   if (indexable && items.length) {
     graph.push({
       '@type': 'ImageGallery', '@id': canonical + '#galeria', name: title, description: desc, url: canonical, inLanguage: 'es-ES',
-      isPartOf: { '@type': 'WebSite', name: 'FishZone', url: url('/') },
+      isPartOf: { '@id': url('/#website') }, publisher: { '@id': url('/#organization') }, author: { '@id': url('/#organization') },
       image: items.map(it => ({
         '@type': 'ImageObject', contentUrl: url('/u/' + it.pub.full), thumbnailUrl: url('/u/' + it.pub.thumb), width: it.fw, height: it.fh,
         name: altOf(it), caption: altOf(it), uploadDate: isoDate(it.approvedAt), creditText: 'Foto de ' + it.alias + ' · FishZone',
@@ -165,6 +164,9 @@ function gallery(ctx) {
         license: url('/aviso-legal.html#fotos-de-la-comunidad'), acquireLicensePage: url('/contacto.html'), contentLocation: { '@type': 'Place', name: placeOf(it) }
       }))
     });
+    // Nodos canónicos de la entidad (mismos @id que la portada) para que las referencias se resuelvan.
+    graph.push({ '@type': 'Organization', '@id': url('/#organization'), name: 'FishZone', url: url('/'), logo: { '@type': 'ImageObject', url: url('/logotipo-512-v3.webp'), width: 512, height: 512 } });
+    graph.push({ '@type': 'WebSite', '@id': url('/#website'), name: 'FishZone', url: url('/'), inLanguage: 'es-ES', publisher: { '@id': url('/#organization') } });
   }
   if (!sp && page === 1) graph.push({ '@type': 'FAQPage', mainEntity: FAQ.map(q => ({ '@type': 'Question', name: q[0], acceptedAnswer: { '@type': 'Answer', text: q[1] } })) });
 

@@ -49,110 +49,127 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pesca de la lubina",
+          "item": "https://fishzone.es/pesca-lubina-andalucia.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Pesca de la lubina",
-     "item": "https://fishzone.es/pesca-lubina-andalucia.html"
+      "@type": "Article",
+      "headline": "Pesca de la lubina en Andalucía: spinning, zonas y temporada",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-09-17",
+      "dateModified": "2026-12-07",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": [
+        "https://fishzone.es/img/lubina-l.webp",
+        "https://fishzone.es/og-image.jpg"
+      ],
+      "mainEntityOfPage": "https://fishzone.es/pesca-lubina-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Dónde se pesca la lubina en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El Estrecho de Gibraltar es la referencia, junto a las playas atlánticas de Huelva y Cádiz y las zonas de roca y espigones de todo el litoral."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué señuelo es mejor para la lubina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Paseantes en superficie con agua calmada, vinilos tipo shad como opción versátil, y señuelos con vibración en agua turbia o de noche."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo es mejor pescar lubina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Otoño e invierno son las mejores temporadas; en verano es más activa al amanecer, al atardecer y de noche."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Con qué línea y bajo pesco la lubina a spinning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trenzado de 0,15-0,20 mm como línea madre y un bajo de fluorocarbono de 0,30-0,40 mm. El fluorocarbono es poco visible y aguanta mejor el roce con rocas y espigones."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué mar es mejor para la lubina?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Un mar algo movido, sobre todo cuando baja tras un temporal pero sigue picado. El oleaje remueve el fondo y desorienta a las presas, lo que activa a la lubina cerca de la orilla."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es seguro pescar lubina desde roca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una de las modalidades con más riesgo: pesca donde rompe el oleaje. Usa calzado de agarre, observa el mar antes de bajar, no pesques solo con mar fuerte y no des la espalda al oleaje."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca de la lubina en Andalucía: spinning, zonas y temporada",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-09-17",
-   "dateModified": "2026-12-07",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": [
-    "https://fishzone.es/img/lubina-l.webp",
-    "https://fishzone.es/og-image.jpg"
-   ],
-   "mainEntityOfPage": "https://fishzone.es/pesca-lubina-andalucia.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Dónde se pesca la lubina en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "El Estrecho de Gibraltar es la referencia, junto a las playas atlánticas de Huelva y Cádiz y las zonas de roca y espigones de todo el litoral."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué señuelo es mejor para la lubina?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Paseantes en superficie con agua calmada, vinilos tipo shad como opción versátil, y señuelos con vibración en agua turbia o de noche."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuándo es mejor pescar lubina?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Otoño e invierno son las mejores temporadas; en verano es más activa al amanecer, al atardecer y de noche."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Con qué línea y bajo pesco la lubina a spinning?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Trenzado de 0,15-0,20 mm como línea madre y un bajo de fluorocarbono de 0,30-0,40 mm. El fluorocarbono es poco visible y aguanta mejor el roce con rocas y espigones."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué mar es mejor para la lubina?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Un mar algo movido, sobre todo cuando baja tras un temporal pero sigue picado. El oleaje remueve el fondo y desorienta a las presas, lo que activa a la lubina cerca de la orilla."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Es seguro pescar lubina desde roca?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Es una de las modalidades con más riesgo: pesca donde rompe el oleaje. Usa calzado de agarre, observa el mar antes de bajar, no pesques solo con mar fuerte y no des la espalda al oleaje."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -161,7 +178,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="salada"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

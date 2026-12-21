@@ -49,27 +49,123 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Inicio","item":"https://fishzone.es/"},
-      {"@type":"ListItem","position":2,"name":"Normativa de pesca continental","item":"https://fishzone.es/normativa-pesca-continental-andalucia.html"}
-    ]},
-    {"@type":"Article","headline":"Normativa de pesca continental en Andalucía: lo esencial de la Orden de 2023","inLanguage":"es-ES","author":{"@type":"Organization","name":"FishZone","url":"https://fishzone.es/sobre-fishzone.html"},"datePublished":"2026-10-08","dateModified":"2026-11-16","publisher":{"@type":"Organization","name":"FishZone","logo":{"@type":"ImageObject","url":"https://fishzone.es/logotipo-512-v3.webp"}},"image":"https://fishzone.es/og-image.jpg","mainEntityOfPage":"https://fishzone.es/normativa-pesca-continental-andalucia.html"},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"¿Se puede pescar de noche en Andalucía?","acceptedAnswer":{"@type":"Answer","text":"No, con carácter general. El horario hábil de la pesca continental va de una hora antes de la salida del sol a una hora después de su puesta (artículo 4 de la Orden de 13 de enero de 2023). Solo hay excepción en las competiciones oficiales de la Federación Andaluza de Pesca Deportiva que requieran horario nocturno. En embalses como Iznájar el horario es más estricto: de la salida a la puesta del sol."}},
-      {"@type":"Question","name":"¿Se puede cebar el agua para atraer peces?","acceptedAnswer":{"@type":"Answer","text":"No. El artículo 9.4 de la Orden prohíbe arrojar o incorporar a las aguas cualquier producto para atraer o inmovilizar a los peces o cebar las aguas antes o durante la pesca. Solo se permite, de forma excepcional, en los entrenamientos y competiciones oficiales de la Federación Andaluza de Pesca Deportiva (artículo 13.5)."}},
-      {"@type":"Question","name":"¿Qué cebos naturales están autorizados?","acceptedAnswer":{"@type":"Answer","text":"Según el artículo 9.2, los cebos naturales son todos los cereales, todas las leguminosas, la patata cocida, la lombriz, el asticot y la masilla. Los cebos artificiales son la cucharilla y las imitaciones de mosca, de invertebrados, de peces y los vinilos. En cotos de trucha común y aguas trucheras solo se permiten cebos artificiales sin muerte con un solo anzuelo sin flecha. En Iznájar, además, están prohibidos los pellets y los boilies."}},
-      {"@type":"Question","name":"¿Cuántas cañas puedo usar?","acceptedAnswer":{"@type":"Answer","text":"Una en aguas trucheras y dos en el resto de aguas y en los cotos de trucha arco iris situados en embalses, con una separación máxima de 10 metros entre ambas (artículo 9.1). Cada caña lleva un solo sedal y un solo anzuelo, salvo el anzuelo triple permitido para masilla, cucharilla y peces artificiales."}},
-      {"@type":"Question","name":"¿Qué talla mínima tiene la carpa o el black bass?","acceptedAnswer":{"@type":"Answer","text":"Ninguna. Las especies exóticas (black bass, lucio, carpa, trucha arco iris y carpín) no tienen limitación de tallas, cupos ni periodo hábil, según el artículo 2 de la Orden. Pero solo pueden pescarse en las áreas autorizadas y no pueden devolverse vivas fuera de ellas."}},
-      {"@type":"Question","name":"¿Puedo vender lo que pesque?","acceptedAnswer":{"@type":"Answer","text":"No. El artículo 3 de la Orden prohíbe la comercialización, directa o indirecta, de las capturas de la pesca continental."}}
-    ]}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Normativa de pesca continental",
+          "item": "https://fishzone.es/normativa-pesca-continental-andalucia.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Normativa de pesca continental en Andalucía: lo esencial de la Orden de 2023",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-10-08",
+      "dateModified": "2026-11-16",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/normativa-pesca-continental-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar de noche en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No, con carácter general. El horario hábil de la pesca continental va de una hora antes de la salida del sol a una hora después de su puesta (artículo 4 de la Orden de 13 de enero de 2023). Solo hay excepción en las competiciones oficiales de la Federación Andaluza de Pesca Deportiva que requieran horario nocturno. En embalses como Iznájar el horario es más estricto: de la salida a la puesta del sol."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede cebar el agua para atraer peces?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El artículo 9.4 de la Orden prohíbe arrojar o incorporar a las aguas cualquier producto para atraer o inmovilizar a los peces o cebar las aguas antes o durante la pesca. Solo se permite, de forma excepcional, en los entrenamientos y competiciones oficiales de la Federación Andaluza de Pesca Deportiva (artículo 13.5)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué cebos naturales están autorizados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Según el artículo 9.2, los cebos naturales son todos los cereales, todas las leguminosas, la patata cocida, la lombriz, el asticot y la masilla. Los cebos artificiales son la cucharilla y las imitaciones de mosca, de invertebrados, de peces y los vinilos. En cotos de trucha común y aguas trucheras solo se permiten cebos artificiales sin muerte con un solo anzuelo sin flecha. En Iznájar, además, están prohibidos los pellets y los boilies."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas cañas puedo usar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una en aguas trucheras y dos en el resto de aguas y en los cotos de trucha arco iris situados en embalses, con una separación máxima de 10 metros entre ambas (artículo 9.1). Cada caña lleva un solo sedal y un solo anzuelo, salvo el anzuelo triple permitido para masilla, cucharilla y peces artificiales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué talla mínima tiene la carpa o el black bass?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ninguna. Las especies exóticas (black bass, lucio, carpa, trucha arco iris y carpín) no tienen limitación de tallas, cupos ni periodo hábil, según el artículo 2 de la Orden. Pero solo pueden pescarse en las áreas autorizadas y no pueden devolverse vivas fuera de ellas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo vender lo que pesque?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El artículo 3 de la Orden prohíbe la comercialización, directa o indirecta, de las capturas de la pesca continental."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
+    }
   ]
 }
 </script>
@@ -79,7 +175,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="tecnicas"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

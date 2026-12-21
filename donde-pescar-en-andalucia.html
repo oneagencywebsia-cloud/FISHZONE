@@ -49,100 +49,117 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Dónde pescar en Andalucía",
+          "item": "https://fishzone.es/donde-pescar-en-andalucia.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Dónde pescar en Andalucía",
-     "item": "https://fishzone.es/donde-pescar-en-andalucia.html"
+      "@type": "Article",
+      "headline": "Pesca en Andalucía 2026: dónde pescar y qué licencia",
+      "inLanguage": "es-ES",
+      "about": "Dónde se puede pescar en Andalucía por provincias",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-11-16",
+      "dateModified": "2026-12-07",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/donde-pescar-en-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede pescar en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En aguas libres de ríos, embalses y lagunas de las ocho provincias, respetando los refugios de pesca (donde está prohibido), los cotos y las condiciones especiales de embalses con mejillón cebra o siluro, como Iznájar. Cada provincia tiene su guía con lo que dice la Orden de 2023."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué licencia hace falta para pescar en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En ríos y embalses, la licencia de pesca continental de la Junta (8,14 € al año en 2026; 4,08 € más si pescas trucha). Para pescar desde la playa, desde una embarcación o bajo el agua, la licencia de pesca marítima de recreo, que es distinta."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué especies se pescan en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Entre las más buscadas: black bass, carpa, barbo ibérico, lucio y trucha en aguas continentales, y dorada y lubina en la costa. El siluro es especie invasora y su pesca está prohibida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde se puede pescar cerca de mí?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Elige tu provincia en esta guía y abre su ficha: ahí están los embalses y ríos donde se puede pescar, los refugios donde no, y las normas que afectan a la zona. Comprueba siempre el visor oficial de la Junta antes de salir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Dónde se informa uno de las normas oficiales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la Orden de 13 de enero de 2023 (BOJA n.º 15) y en la página oficial de vedas y periodos hábiles de la Junta de Andalucía. FishZone resume ambas y enlaza las fuentes, pero la referencia es siempre la oficial."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca en Andalucía 2026: dónde pescar y qué licencia",
-   "inLanguage": "es-ES",
-   "about": "Dónde se puede pescar en Andalucía por provincias",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-11-16",
-   "dateModified": "2026-12-07",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": "https://fishzone.es/og-image.jpg",
-   "mainEntityOfPage": "https://fishzone.es/donde-pescar-en-andalucia.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Dónde se puede pescar en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En aguas libres de ríos, embalses y lagunas de las ocho provincias, respetando los refugios de pesca (donde está prohibido), los cotos y las condiciones especiales de embalses con mejillón cebra o siluro, como Iznájar. Cada provincia tiene su guía con lo que dice la Orden de 2023."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué licencia hace falta para pescar en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En ríos y embalses, la licencia de pesca continental de la Junta (8,14 € al año en 2026; 4,08 € más si pescas trucha). Para pescar desde la playa, desde una embarcación o bajo el agua, la licencia de pesca marítima de recreo, que es distinta."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué especies se pescan en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Entre las más buscadas: black bass, carpa, barbo ibérico, lucio y trucha en aguas continentales, y dorada y lubina en la costa. El siluro es especie invasora y su pesca está prohibida."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Dónde se puede pescar cerca de mí?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Elige tu provincia en esta guía y abre su ficha: ahí están los embalses y ríos donde se puede pescar, los refugios donde no, y las normas que afectan a la zona. Comprueba siempre el visor oficial de la Junta antes de salir."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Dónde se informa uno de las normas oficiales?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En la Orden de 13 de enero de 2023 (BOJA n.º 15) y en la página oficial de vedas y periodos hábiles de la Junta de Andalucía. FishZone resume ambas y enlaza las fuentes, pero la referencia es siempre la oficial."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -151,7 +168,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

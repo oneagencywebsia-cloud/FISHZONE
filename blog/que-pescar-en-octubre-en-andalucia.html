@@ -49,26 +49,113 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Inicio","item":"https://fishzone.es/"},
-      {"@type":"ListItem","position":2,"name":"Blog","item":"https://fishzone.es/blog/"},
-      {"@type":"ListItem","position":3,"name":"Qué pescar en octubre","item":"https://fishzone.es/blog/que-pescar-en-octubre-en-andalucia.html"}
-    ]},
-    {"@type":"BlogPosting","headline":"Qué pescar en octubre en Andalucía: barbo, bass y carpa","inLanguage":"es-ES","author":{"@type":"Organization","name":"FishZone","url":"https://fishzone.es/sobre-fishzone.html"},"datePublished":"2026-10-08","dateModified":"2026-10-08","publisher":{"@type":"Organization","name":"FishZone","logo":{"@type":"ImageObject","url":"https://fishzone.es/logotipo-512-v3.webp"}},"image":"https://fishzone.es/og-image.jpg","mainEntityOfPage":"https://fishzone.es/blog/que-pescar-en-octubre-en-andalucia.html"},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"¿Cuál es la mejor especie para pescar en octubre en Andalucía?","acceptedAnswer":{"@type":"Answer","text":"El barbo ibérico: octubre es su mejor época, porque se ceba a fondo en el Genil y el Guadalquivir antes del frío. El black bass sigue fuerte y la carpa aprovecha las últimas aguas templadas."}},
-      {"@type":"Question","name":"¿Hasta cuándo se puede pescar trucha en Andalucía?","acceptedAnswer":{"@type":"Answer","text":"El periodo hábil de la trucha común va del 1 de mayo al 15 de octubre, solo en los cotos y aguas trucheras habilitadas y con suelta. Comprueba siempre la normativa vigente."}},
-      {"@type":"Question","name":"¿Se puede pescar barbo en octubre?","acceptedAnswer":{"@type":"Answer","text":"Sí. El periodo hábil del barbo va del 1 de julio al 25 de febrero, con captura y suelta obligatoria. Devuélvelo siempre al agua cuanto antes, con las manos mojadas."}},
-      {"@type":"Question","name":"¿Qué cebo uso para el barbo?","acceptedAnswer":{"@type":"Answer","text":"Maíz u otros cebos naturales autorizados (cereales, legumbres, masilla, lombriz) presentados al fondo. No se puede cebar la zona: el cebado de las aguas está prohibido salvo en competiciones oficiales."}}
-    ]}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://fishzone.es/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Qué pescar en octubre",
+          "item": "https://fishzone.es/blog/que-pescar-en-octubre-en-andalucia.html"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Qué pescar en octubre en Andalucía: barbo, bass y carpa",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-10-08",
+      "dateModified": "2026-10-08",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/blog/que-pescar-en-octubre-en-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la mejor especie para pescar en octubre en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El barbo ibérico: octubre es su mejor época, porque se ceba a fondo en el Genil y el Guadalquivir antes del frío. El black bass sigue fuerte y la carpa aprovecha las últimas aguas templadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hasta cuándo se puede pescar trucha en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El periodo hábil de la trucha común va del 1 de mayo al 15 de octubre, solo en los cotos y aguas trucheras habilitadas y con suelta. Comprueba siempre la normativa vigente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar barbo en octubre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. El periodo hábil del barbo va del 1 de julio al 25 de febrero, con captura y suelta obligatoria. Devuélvelo siempre al agua cuanto antes, con las manos mojadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué cebo uso para el barbo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Maíz u otros cebos naturales autorizados (cereales, legumbres, masilla, lombriz) presentados al fondo. No se puede cebar la zona: el cebado de las aguas está prohibido salvo en competiciones oficiales."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
+    }
   ]
 }
 </script>
@@ -78,8 +165,8 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="hero"></div></div>
 <nav class="gz-nav">
-  <img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
-  <span class="brand">Fish<span>Zone</span></span>
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>
 
@@ -92,7 +179,7 @@
   </div>
 </header>
 
-<nav class="gz-crumb"><a href="/">Inicio</a> › <a href="/blog/">Blog</a><a href="/capturas/">Capturas</a><a href="/normativa-pesca-continental-andalucia.html">Normativa</a> › Qué pescar en octubre</nav>
+<nav class="gz-crumb"><a href="/">Inicio</a> › <a href="/blog/">Blog</a> › Qué pescar en octubre</nav>
 
 <main class="gz-wrap">
   <div class="gz-meta"><span class="by">Por <strong>Redacción FishZone</strong> · Santaella (Córdoba)</span><span class="dot">•</span><span>Publicado el 8 de octubre de 2026</span></div>
@@ -169,7 +256,7 @@
 <footer class="gz-foot">
   © 2026 FishZone — Santaella · Córdoba · Andalucía
   <div class="links">
-    <a href="/">Inicio</a><a href="/donde-pescar-en-andalucia.html">Pesca en Andalucía</a><a href="/sobre-fishzone.html">Sobre FishZone</a><a href="/contacto.html">Contacto</a><a href="/privacidad.html">Privacidad</a><a href="/aviso-legal.html">Aviso Legal</a>
+    <a href="/">Inicio</a><a href="/donde-pescar-en-andalucia.html">Pesca en Andalucía</a><a href="/blog/">Blog</a><a href="/capturas/">Capturas</a><a href="/normativa-pesca-continental-andalucia.html">Normativa</a><a href="/sobre-fishzone.html">Sobre FishZone</a><a href="/contacto.html">Contacto</a><a href="/privacidad.html">Privacidad</a><a href="/aviso-legal.html">Aviso Legal</a>
   <a href="#" onclick="event.preventDefault();window.fzConsent?fzConsent.manage():0">Gestionar consentimiento</a></div>
 </footer>
 <script>

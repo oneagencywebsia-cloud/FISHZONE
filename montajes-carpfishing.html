@@ -49,117 +49,134 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Montajes de carpfishing",
+          "item": "https://fishzone.es/montajes-carpfishing.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Montajes de carpfishing",
-     "item": "https://fishzone.es/montajes-carpfishing.html"
+      "@type": "Article",
+      "headline": "Montajes de carpfishing: Hair Rig, Chod Rig y más",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-07-15",
+      "dateModified": "2026-12-07",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": [
+        "https://fishzone.es/img/carpa-l.webp",
+        "https://fishzone.es/og-image.jpg"
+      ],
+      "mainEntityOfPage": "https://fishzone.es/montajes-carpfishing.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué montaje de carpfishing es mejor para empezar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El Hair Rig básico con plomo fijo: sencillo, se auto-clava y funciona en la mayoría de fondos limpios. Cuando lo domines, añade el Chod Rig para fondos con lodo o vegetación."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo debo usar el Chod Rig?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En fondos irregulares, con lodo, hojas o vegetación, donde un montaje normal quedaría oculto. El Chod presenta el cebo por encima del fondo y siempre visible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué la carpa escupe el cebo sin clavarse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Suele ser por un pelo mal ajustado, un anzuelo romo o un plomo demasiado ligero. Ajusta el cebo a 1-2 cm del anzuelo y usa plomos de 90-100 g o más."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Trenzado o fluorocarbono para el bajo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El trenzado blando es la opción clásica del Hair Rig por su naturalidad; el fluorocarbono o los bajos rígidos se usan en Chod y Ronnie Rig. Cada montaje pide su material."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "Cómo montar el Hair Rig",
+      "description": "El montaje base de carpfishing: separa el cebo del anzuelo con un pelo para que la carpa lo aspire sin notar el metal.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "text": "Corta unos 20 cm de trenzado de bajo (braid) y haz una pequeña gaza en un extremo con un nudo simple: ese será el pelo."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Enhebra el boilie en el pelo con una aguja y fíjalo con un stopper."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Pasa el otro extremo del trenzado por el ojal del anzuelo y da 7-8 vueltas alrededor de la tija con el nudo sin nudo (knotless knot), volviendo a pasar por el ojal."
+        },
+        {
+          "@type": "HowToStep",
+          "text": "Ajusta el pelo para que el boilie quede a 1-2 cm de la curva del anzuelo. Une el otro extremo a un emerillón."
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Montajes de carpfishing: Hair Rig, Chod Rig y más",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-07-15",
-   "dateModified": "2026-12-07",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": [
-    "https://fishzone.es/img/carpa-l.webp",
-    "https://fishzone.es/og-image.jpg"
-   ],
-   "mainEntityOfPage": "https://fishzone.es/montajes-carpfishing.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Qué montaje de carpfishing es mejor para empezar?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "El Hair Rig básico con plomo fijo: sencillo, se auto-clava y funciona en la mayoría de fondos limpios. Cuando lo domines, añade el Chod Rig para fondos con lodo o vegetación."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuándo debo usar el Chod Rig?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En fondos irregulares, con lodo, hojas o vegetación, donde un montaje normal quedaría oculto. El Chod presenta el cebo por encima del fondo y siempre visible."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Por qué la carpa escupe el cebo sin clavarse?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Suele ser por un pelo mal ajustado, un anzuelo romo o un plomo demasiado ligero. Ajusta el cebo a 1-2 cm del anzuelo y usa plomos de 90-100 g o más."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Trenzado o fluorocarbono para el bajo?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "El trenzado blando es la opción clásica del Hair Rig por su naturalidad; el fluorocarbono o los bajos rígidos se usan en Chod y Ronnie Rig. Cada montaje pide su material."
-     }
-    }
-   ]
-  },
-  {
-   "@type": "HowTo",
-   "name": "Cómo montar el Hair Rig",
-   "description": "El montaje base de carpfishing: separa el cebo del anzuelo con un pelo para que la carpa lo aspire sin notar el metal.",
-   "step": [
-    {
-     "@type": "HowToStep",
-     "text": "Corta unos 20 cm de trenzado de bajo (braid) y haz una pequeña gaza en un extremo con un nudo simple: ese será el pelo."
-    },
-    {
-     "@type": "HowToStep",
-     "text": "Enhebra el boilie en el pelo con una aguja y fíjalo con un stopper."
-    },
-    {
-     "@type": "HowToStep",
-     "text": "Pasa el otro extremo del trenzado por el ojal del anzuelo y da 7-8 vueltas alrededor de la tija con el nudo sin nudo (knotless knot), volviendo a pasar por el ojal."
-    },
-    {
-     "@type": "HowToStep",
-     "text": "Ajusta el pelo para que el boilie quede a 1-2 cm de la curva del anzuelo. Une el otro extremo a un emerillón."
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -168,7 +185,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="blueprint"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

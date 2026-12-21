@@ -4,7 +4,6 @@ User-agent: *
 Allow: /
 Disallow: /admin/
 Disallow: /api/
-Crawl-delay: 1
 
 # Bloquear bots de scraping SEO agresivos
 User-agent: AhrefsBot

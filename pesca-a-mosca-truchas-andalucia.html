@@ -49,86 +49,103 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pesca de la trucha a mosca",
+          "item": "https://fishzone.es/pesca-a-mosca-truchas-andalucia.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Pesca de la trucha a mosca",
-     "item": "https://fishzone.es/pesca-a-mosca-truchas-andalucia.html"
-    }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca de la trucha a mosca en Andalucía: Sierra Nevada y Cazorla",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-06-18",
-   "dateModified": "2026-11-11",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": [
-    "https://fishzone.es/img/trucha-l.webp",
-    "https://fishzone.es/og-image.jpg"
-   ],
-   "mainEntityOfPage": "https://fishzone.es/pesca-a-mosca-truchas-andalucia.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Dónde pescar truchas en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En Sierra Nevada (alto Genil, Monachil, Dílar) y en Cazorla (río Borosa), normalmente en cotos con permiso."
-     }
+      "@type": "Article",
+      "headline": "Pesca de la trucha a mosca en Andalucía: Sierra Nevada y Cazorla",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-06-18",
+      "dateModified": "2026-11-11",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": [
+        "https://fishzone.es/img/trucha-l.webp",
+        "https://fishzone.es/og-image.jpg"
+      ],
+      "mainEntityOfPage": "https://fishzone.es/pesca-a-mosca-truchas-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
     },
     {
-     "@type": "Question",
-     "name": "¿Cuándo se puede pescar trucha?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Con carácter general del 1 de mayo al 15 de octubre, solo en cotos y aguas trucheras. El resto del año está en veda. Confirma la resolución vigente."
-     }
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Dónde pescar truchas en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En Sierra Nevada (alto Genil, Monachil, Dílar) y en Cazorla (río Borosa), normalmente en cotos con permiso."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo se puede pescar trucha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con carácter general del 1 de mayo al 15 de octubre, solo en cotos y aguas trucheras. El resto del año está en veda. Confirma la resolución vigente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es difícil empezar con la mosca?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tiene curva de aprendizaje en el lanzado, pero con una caña 4–5, ninfas y paciencia se cogen las primeras truchas antes de lo que crees."
+          }
+        }
+      ]
     },
     {
-     "@type": "Question",
-     "name": "¿Es difícil empezar con la mosca?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Tiene curva de aprendizaje en el lanzado, pero con una caña 4–5, ninfas y paciencia se cogen las primeras truchas antes de lo que crees."
-     }
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -137,7 +154,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="rios"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

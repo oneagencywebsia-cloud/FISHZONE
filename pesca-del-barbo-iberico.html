@@ -49,94 +49,111 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pesca del barbo ibérico",
+          "item": "https://fishzone.es/pesca-del-barbo-iberico.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Pesca del barbo ibérico",
-     "item": "https://fishzone.es/pesca-del-barbo-iberico.html"
+      "@type": "Article",
+      "headline": "Pesca del barbo ibérico en Andalucía: técnica, cebos y dónde",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-06-24",
+      "dateModified": "2026-12-07",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": [
+        "https://fishzone.es/img/barbo-l.webp",
+        "https://fishzone.es/og-image.jpg"
+      ],
+      "mainEntityOfPage": "https://fishzone.es/pesca-del-barbo-iberico.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿El barbo ibérico se come?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En Andalucía no: es de captura y suelta obligatoria y hay que devolverlo al agua de inmediato (Orden de 13 de enero de 2023)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es la mejor hora para el barbo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El amanecer y el atardecer son las mejores ventanas, sobre todo en verano. En otoño puede comer bien durante toda la mañana."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hace falta feeder para pescar barbo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No es imprescindible. A fondo clásico con maíz se cogen barbos de sobra. El feeder puede ser eficaz, pero un cestillo cargado de cebo podría considerarse cebado de las aguas, que está prohibido: consulta antes la normativa."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito licencia para pescar barbo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, la licencia continental de Andalucía es obligatoria. Mira la guía para sacar la licencia paso a paso."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Pesca del barbo ibérico en Andalucía: técnica, cebos y dónde",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-06-24",
-   "dateModified": "2026-12-07",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": [
-    "https://fishzone.es/img/barbo-l.webp",
-    "https://fishzone.es/og-image.jpg"
-   ],
-   "mainEntityOfPage": "https://fishzone.es/pesca-del-barbo-iberico.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿El barbo ibérico se come?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "En Andalucía no: es de captura y suelta obligatoria y hay que devolverlo al agua de inmediato (Orden de 13 de enero de 2023)."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuál es la mejor hora para el barbo?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "El amanecer y el atardecer son las mejores ventanas, sobre todo en verano. En otoño puede comer bien durante toda la mañana."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Hace falta feeder para pescar barbo?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No es imprescindible. A fondo clásico con maíz se cogen barbos de sobra. El feeder puede ser eficaz, pero un cestillo cargado de cebo podría considerarse cebado de las aguas, que está prohibido: consulta antes la normativa."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Necesito licencia para pescar barbo?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Sí, la licencia continental de Andalucía es obligatoria. Mira la guía para sacar la licencia paso a paso."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -145,7 +162,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="rios"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

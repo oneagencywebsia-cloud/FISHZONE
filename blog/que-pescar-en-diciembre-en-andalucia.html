@@ -49,26 +49,113 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Inicio","item":"https://fishzone.es/"},
-      {"@type":"ListItem","position":2,"name":"Blog","item":"https://fishzone.es/blog/"},
-      {"@type":"ListItem","position":3,"name":"Qué pescar en diciembre","item":"https://fishzone.es/blog/que-pescar-en-diciembre-en-andalucia.html"}
-    ]},
-    {"@type":"BlogPosting","headline":"Qué pescar en diciembre en Andalucía: lucio, carpa y lubina","inLanguage":"es-ES","author":{"@type":"Organization","name":"FishZone","url":"https://fishzone.es/sobre-fishzone.html"},"datePublished":"2026-10-08","dateModified":"2026-10-08","publisher":{"@type":"Organization","name":"FishZone","logo":{"@type":"ImageObject","url":"https://fishzone.es/logotipo-512-v3.webp"}},"image":"https://fishzone.es/og-image.jpg","mainEntityOfPage":"https://fishzone.es/blog/que-pescar-en-diciembre-en-andalucia.html"},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"¿Qué se puede pescar en diciembre en Andalucía?","acceptedAnswer":{"@type":"Answer","text":"Sobre todo lucio, en los embalses donde está autorizado; carpa en los días templados y en las horas de más sol; barbo, que sigue en periodo hábil hasta el 25 de febrero con captura y suelta; y lubina en la costa, sobre todo con mar picada tras un temporal."}},
-      {"@type":"Question","name":"¿Cómo se pesca el lucio en invierno?","acceptedAnswer":{"@type":"Answer","text":"Con presentaciones lentas: jerkbaits suspending y cucharas trabajados despacio, con paciencia y en profundidad. En invierno el lucio es el protagonista de los embalses donde su pesca está permitida."}},
-      {"@type":"Question","name":"¿A qué hora conviene salir en diciembre?","acceptedAnswer":{"@type":"Answer","text":"En invierno merecen la pena las horas de más sol, cuando sube un poco la temperatura. Con pocas horas de luz, planifica la salida para volver con margen."}},
-      {"@type":"Question","name":"¿Se puede pescar trucha en diciembre?","acceptedAnswer":{"@type":"Answer","text":"No. El periodo hábil de la trucha común va del 1 de mayo al 15 de octubre. Comprueba siempre la normativa vigente."}}
-    ]}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://fishzone.es/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Qué pescar en diciembre",
+          "item": "https://fishzone.es/blog/que-pescar-en-diciembre-en-andalucia.html"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "headline": "Qué pescar en diciembre en Andalucía: lucio, carpa y lubina",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-10-08",
+      "dateModified": "2026-10-08",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/blog/que-pescar-en-diciembre-en-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué se puede pescar en diciembre en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sobre todo lucio, en los embalses donde está autorizado; carpa en los días templados y en las horas de más sol; barbo, que sigue en periodo hábil hasta el 25 de febrero con captura y suelta; y lubina en la costa, sobre todo con mar picada tras un temporal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo se pesca el lucio en invierno?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con presentaciones lentas: jerkbaits suspending y cucharas trabajados despacio, con paciencia y en profundidad. En invierno el lucio es el protagonista de los embalses donde su pesca está permitida."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿A qué hora conviene salir en diciembre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En invierno merecen la pena las horas de más sol, cuando sube un poco la temperatura. Con pocas horas de luz, planifica la salida para volver con margen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar trucha en diciembre?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El periodo hábil de la trucha común va del 1 de mayo al 15 de octubre. Comprueba siempre la normativa vigente."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
+    }
   ]
 }
 </script>
@@ -78,8 +165,8 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="hero"></div></div>
 <nav class="gz-nav">
-  <img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
-  <span class="brand">Fish<span>Zone</span></span>
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>
 
@@ -92,7 +179,7 @@
   </div>
 </header>
 
-<nav class="gz-crumb"><a href="/">Inicio</a> › <a href="/blog/">Blog</a><a href="/capturas/">Capturas</a><a href="/normativa-pesca-continental-andalucia.html">Normativa</a> › Qué pescar en diciembre</nav>
+<nav class="gz-crumb"><a href="/">Inicio</a> › <a href="/blog/">Blog</a> › Qué pescar en diciembre</nav>
 
 <main class="gz-wrap">
   <div class="gz-meta"><span class="by">Por <strong>Redacción FishZone</strong> · Santaella (Córdoba)</span><span class="dot">•</span><span>Publicado el 8 de octubre de 2026</span></div>
@@ -176,7 +263,7 @@
 <footer class="gz-foot">
   © 2026 FishZone — Santaella · Córdoba · Andalucía
   <div class="links">
-    <a href="/">Inicio</a><a href="/donde-pescar-en-andalucia.html">Pesca en Andalucía</a><a href="/sobre-fishzone.html">Sobre FishZone</a><a href="/contacto.html">Contacto</a><a href="/privacidad.html">Privacidad</a><a href="/aviso-legal.html">Aviso Legal</a>
+    <a href="/">Inicio</a><a href="/donde-pescar-en-andalucia.html">Pesca en Andalucía</a><a href="/blog/">Blog</a><a href="/capturas/">Capturas</a><a href="/normativa-pesca-continental-andalucia.html">Normativa</a><a href="/sobre-fishzone.html">Sobre FishZone</a><a href="/contacto.html">Contacto</a><a href="/privacidad.html">Privacidad</a><a href="/aviso-legal.html">Aviso Legal</a>
   <a href="#" onclick="event.preventDefault();window.fzConsent?fzConsent.manage():0">Gestionar consentimiento</a></div>
 </footer>
 <script>

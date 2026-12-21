@@ -49,25 +49,107 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@graph":[
-    {"@type":"BreadcrumbList","itemListElement":[
-      {"@type":"ListItem","position":1,"name":"Inicio","item":"https://fishzone.es/"},
-      {"@type":"ListItem","position":2,"name":"Equipo básico para empezar a pescar","item":"https://fishzone.es/equipo-basico-para-empezar-a-pescar.html"}
-    ]},
-    {"@type":"Article","headline":"Equipo básico para empezar a pescar en Andalucía","inLanguage":"es-ES","author":{"@type":"Organization","name":"FishZone","url":"https://fishzone.es/sobre-fishzone.html"},"datePublished":"2026-10-08","dateModified":"2026-10-11","publisher":{"@type":"Organization","name":"FishZone","logo":{"@type":"ImageObject","url":"https://fishzone.es/logotipo-512-v3.webp"}},"image":"https://fishzone.es/og-image.jpg","mainEntityOfPage":"https://fishzone.es/equipo-basico-para-empezar-a-pescar.html"},
-    {"@type":"FAQPage","mainEntity":[
-      {"@type":"Question","name":"¿Cuánto cuesta empezar a pescar en Andalucía?","acceptedAnswer":{"@type":"Answer","text":"Lo imprescindible es una licencia de pesca continental, una caña y un carrete polivalentes, línea, anzuelos o señuelos y unos pocos accesorios. Se puede empezar con un equipo sencillo y mejorar después; prioriza el carrete y la licencia antes que gadgets."}},
-      {"@type":"Question","name":"¿Necesito licencia para pescar en un embalse o río?","acceptedAnswer":{"@type":"Answer","text":"Sí. Para pescar en aguas continentales de Andalucía necesitas licencia de pesca continental en vigor, además de respetar las normas del tramo o embalse concreto."}},
-      {"@type":"Question","name":"¿Qué caña compro si no sé qué técnica me gustará?","acceptedAnswer":{"@type":"Answer","text":"Una caña de spinning polivalente de 2,10-2,40 m y 5-25 g con un carrete de talla 2500-3000. Sirve para señuelos, pesca ligera de fondo y es cómoda para aprender."}},
-      {"@type":"Question","name":"¿Es mejor comprar online o en una tienda física?","acceptedAnswer":{"@type":"Answer","text":"Para la primera caña conviene tocarla en tienda y recibir consejo. Para consumibles como línea, anzuelos o señuelos, comprar online suele salir más cuenta si ya sabes lo que necesitas."}}
-    ]}
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Equipo básico para empezar a pescar",
+          "item": "https://fishzone.es/equipo-basico-para-empezar-a-pescar.html"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "headline": "Equipo básico para empezar a pescar en Andalucía",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-10-08",
+      "dateModified": "2026-10-11",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": "https://fishzone.es/og-image.jpg",
+      "mainEntityOfPage": "https://fishzone.es/equipo-basico-para-empezar-a-pescar.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta empezar a pescar en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lo imprescindible es una licencia de pesca continental, una caña y un carrete polivalentes, línea, anzuelos o señuelos y unos pocos accesorios. Se puede empezar con un equipo sencillo y mejorar después; prioriza el carrete y la licencia antes que gadgets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito licencia para pescar en un embalse o río?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Para pescar en aguas continentales de Andalucía necesitas licencia de pesca continental en vigor, además de respetar las normas del tramo o embalse concreto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué caña compro si no sé qué técnica me gustará?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una caña de spinning polivalente de 2,10-2,40 m y 5-25 g con un carrete de talla 2500-3000. Sirve para señuelos, pesca ligera de fondo y es cómoda para aprender."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es mejor comprar online o en una tienda física?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para la primera caña conviene tocarla en tienda y recibir consejo. Para consumibles como línea, anzuelos o señuelos, comprar online suele salir más cuenta si ya sabes lo que necesitas."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
+    }
   ]
 }
 </script>
@@ -77,7 +159,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="tecnicas"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

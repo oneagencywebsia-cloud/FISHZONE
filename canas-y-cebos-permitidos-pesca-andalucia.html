@@ -49,101 +49,118 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cañas y cebos permitidos",
+          "item": "https://fishzone.es/canas-y-cebos-permitidos-pesca-andalucia.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Cañas y cebos permitidos",
-     "item": "https://fishzone.es/canas-y-cebos-permitidos-pesca-andalucia.html"
+      "@type": "Article",
+      "headline": "Cuántas cañas y qué cebos están permitidos en la pesca continental de Andalucía",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": [
+        "https://fishzone.es/og-image.jpg"
+      ],
+      "mainEntityOfPage": "https://fishzone.es/canas-y-cebos-permitidos-pesca-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuántas cañas se pueden usar a la vez para pescar en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Una en aguas trucheras y dos en el resto de aguas y en los cotos de trucha arco iris situados en embalses, con una separación máxima de hasta 10 metros de orilla entre ambas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántos anzuelos se pueden usar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con carácter general, un solo sedal y un solo anzuelo, o un anzuelo triple para pescar con masilla, cucharilla y peces artificiales. En cebos artificiales sin muerte se admiten hasta tres imitaciones de mosca en anzuelos simples sin flecha."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué cebos naturales están permitidos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Todos los cereales, todas las leguminosas, patata cocida, lombriz, asticot y masilla, según el artículo 9.2 de la Orden de 13 de enero de 2023."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se pueden usar peces como cebo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Está prohibido usar peces como cebo, y también cualquier ejemplar de especies exóticas invasoras del Catálogo, vivo o muerto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede cebar el agua?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No: la Orden prohíbe arrojar o incorporar al agua productos para atraer o inmovilizar a los peces, o cebar las aguas antes o durante la pesca, salvo en competiciones oficiales de la Federación Andaluza de Pesca Deportiva."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Cuántas cañas y qué cebos están permitidos en la pesca continental de Andalucía",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-12-18",
-   "dateModified": "2026-12-18",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": [
-    "https://fishzone.es/og-image.jpg"
-   ],
-   "mainEntityOfPage": "https://fishzone.es/canas-y-cebos-permitidos-pesca-andalucia.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Cuántas cañas se pueden usar a la vez para pescar en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Una en aguas trucheras y dos en el resto de aguas y en los cotos de trucha arco iris situados en embalses, con una separación máxima de hasta 10 metros de orilla entre ambas."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuántos anzuelos se pueden usar?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Con carácter general, un solo sedal y un solo anzuelo, o un anzuelo triple para pescar con masilla, cucharilla y peces artificiales. En cebos artificiales sin muerte se admiten hasta tres imitaciones de mosca en anzuelos simples sin flecha."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Qué cebos naturales están permitidos?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Todos los cereales, todas las leguminosas, patata cocida, lombriz, asticot y masilla, según el artículo 9.2 de la Orden de 13 de enero de 2023."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se pueden usar peces como cebo?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. Está prohibido usar peces como cebo, y también cualquier ejemplar de especies exóticas invasoras del Catálogo, vivo o muerto."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede cebar el agua?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No: la Orden prohíbe arrojar o incorporar al agua productos para atraer o inmovilizar a los peces, o cebar las aguas antes o durante la pesca, salvo en competiciones oficiales de la Federación Andaluza de Pesca Deportiva."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -152,7 +169,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>

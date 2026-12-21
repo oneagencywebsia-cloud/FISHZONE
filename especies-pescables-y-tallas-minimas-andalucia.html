@@ -49,101 +49,118 @@
 <meta property="og:image" content="https://fishzone.es/og-image.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta property="og:locale" content="es_ES" />
-<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="/guia.css?v=20261125" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />
+<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />
+<link rel="stylesheet" href="/guia.css?v=20261221" /><link rel="stylesheet" href="/ios.css?v=20261012" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>
 <script type="application/ld+json">
 {
- "@context": "https://schema.org",
- "@graph": [
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
+  "@context": "https://schema.org",
+  "@graph": [
     {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Inicio",
-     "item": "https://fishzone.es/"
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://fishzone.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Especies pescables y tallas",
+          "item": "https://fishzone.es/especies-pescables-y-tallas-minimas-andalucia.html"
+        }
+      ]
     },
     {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Especies pescables y tallas",
-     "item": "https://fishzone.es/especies-pescables-y-tallas-minimas-andalucia.html"
+      "@type": "Article",
+      "headline": "Especies pescables, tallas mínimas y periodos hábiles en la pesca continental de Andalucía",
+      "inLanguage": "es-ES",
+      "author": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      },
+      "image": [
+        "https://fishzone.es/og-image.jpg"
+      ],
+      "mainEntityOfPage": "https://fishzone.es/especies-pescables-y-tallas-minimas-andalucia.html",
+      "isPartOf": {
+        "@id": "https://fishzone.es/#website"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué peces se pueden pescar en aguas continentales de Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Barbos, boga y trucha común en captura y suelta; albur, baila, capitán, liseta, lubina y platija con talla mínima; y black bass, lucio, carpa, carpín y trucha arco iris sin límite de talla, con las restricciones de área y coto de la Orden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede pescar la tenca o el cacho en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La Orden de 13 de enero de 2023 prohíbe el ejercicio de la pesca continental sobre cacho y tenca."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo se puede pescar el barbo en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Del 1 de julio al 25 de febrero, y siempre en captura y suelta con devolución inmediata al agua."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuándo se puede pescar la trucha en Andalucía?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con carácter general del 1 de mayo al 15 de octubre, solo en cotos y aguas trucheras no declaradas refugio, y en captura y suelta. En el río Zumeta va del 1 de abril al 30 de septiembre."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Hay talla mínima para el black bass o el lucio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No: la Orden los incluye entre las especies sin limitación de talla, pero solo se pueden pescar en las áreas autorizadas y fuera de ellas deben sacrificarse."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://fishzone.es/#organization",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://fishzone.es/logotipo-512-v3.webp",
+        "width": 512,
+        "height": 512
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://fishzone.es/#website",
+      "name": "FishZone",
+      "url": "https://fishzone.es/",
+      "inLanguage": "es-ES",
+      "publisher": {
+        "@id": "https://fishzone.es/#organization"
+      }
     }
-   ]
-  },
-  {
-   "@type": "Article",
-   "headline": "Especies pescables, tallas mínimas y periodos hábiles en la pesca continental de Andalucía",
-   "inLanguage": "es-ES",
-   "author": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "url": "https://fishzone.es/sobre-fishzone.html"
-   },
-   "datePublished": "2026-12-18",
-   "dateModified": "2026-12-18",
-   "publisher": {
-    "@type": "Organization",
-    "name": "FishZone",
-    "logo": {
-     "@type": "ImageObject",
-     "url": "https://fishzone.es/logotipo-512-v3.webp"
-    }
-   },
-   "image": [
-    "https://fishzone.es/og-image.jpg"
-   ],
-   "mainEntityOfPage": "https://fishzone.es/especies-pescables-y-tallas-minimas-andalucia.html"
-  },
-  {
-   "@type": "FAQPage",
-   "mainEntity": [
-    {
-     "@type": "Question",
-     "name": "¿Qué peces se pueden pescar en aguas continentales de Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Barbos, boga y trucha común en captura y suelta; albur, baila, capitán, liseta, lubina y platija con talla mínima; y black bass, lucio, carpa, carpín y trucha arco iris sin límite de talla, con las restricciones de área y coto de la Orden."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Se puede pescar la tenca o el cacho en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No. La Orden de 13 de enero de 2023 prohíbe el ejercicio de la pesca continental sobre cacho y tenca."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuándo se puede pescar el barbo en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Del 1 de julio al 25 de febrero, y siempre en captura y suelta con devolución inmediata al agua."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Cuándo se puede pescar la trucha en Andalucía?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Con carácter general del 1 de mayo al 15 de octubre, solo en cotos y aguas trucheras no declaradas refugio, y en captura y suelta. En el río Zumeta va del 1 de abril al 30 de septiembre."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "¿Hay talla mínima para el black bass o el lucio?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "No: la Orden los incluye entre las especies sin limitación de talla, pero solo se pueden pescar en las áreas autorizadas y fuera de ellas deben sacrificarse."
-     }
-    }
-   ]
-  }
- ]
+  ]
 }
 </script>
 <link rel="stylesheet" href="/scenes.css?v=20261011" />
@@ -152,7 +169,7 @@
 <body>
 <div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>
 <nav class="gz-nav">
-  <a href="/" aria-label="FishZone: volver al inicio" style="display:contents;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
+  <a href="/" aria-label="FishZone: volver al inicio" style="display:flex;flex-shrink:0;align-items:center;gap:.7rem;color:inherit;text-decoration:none"><img src="/logotipo-150-v3.webp" alt="FishZone" width="36" height="36" />
   <span class="brand">Fish<span>Zone</span></span></a>
   <a class="home" href="/">← Inicio</a><a class="gz-nav-cta" href="/capturas/#enviar" data-cta="nav">📸 Subir captura</a>
 </nav>
