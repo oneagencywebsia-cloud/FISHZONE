@@ -118,9 +118,6 @@ html.fx-lite body>nav:not(.gz-crumb):not(.gz-nav):not(.lz-nav),html.fx-lite .gz-
   .gz-faq details::details-content{transition:none}
 }
 
-/* ---------- Barra de progreso de scroll: por encima de la cápsula de navegación ---------- */
-#scroll-progress{top:0;z-index:101;height:3px;border-radius:0 3px 3px 0;box-shadow:0 0 10px rgba(201,168,76,.55),0 0 2px rgba(63,208,186,.8)}
-
 /* ---------- Cuadros de información: cristal translúcido + luz que sigue al puntero ---------- */
 .card,.location-card,.bait-card,.tech-card,.gear-card,.sub-card,.shop-card,.rig-card,
 .norm-card,.level-card,.embalse-card,.quick-card,.gz-card,.gz-author,.gz-rel-grid a,.gz-box{
