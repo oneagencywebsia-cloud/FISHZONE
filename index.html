@@ -694,7 +694,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 
 /* ── Scroll satisfactorio: la perla que viaja por la barra de progreso ──
    Una sola capa (transform+opacity). Solo .fx-full (dispositivos capaces). */
-#scroll-orb{position:fixed;top:calc(var(--nav-h) - 4px);left:0;width:10px;height:10px;margin-left:-5px;border-radius:50%;z-index:100;pointer-events:none;background:radial-gradient(circle,#fff 0%,var(--gold) 55%,transparent 72%);box-shadow:0 0 10px 2px rgba(201,168,76,.7);opacity:0;transition:opacity .3s;will-change:transform}
+/* centrado en la barra: ios.css la pone en top:0 con 3px de alto */
+#scroll-orb{position:fixed;top:-3.5px;left:0;width:10px;height:10px;margin-left:-5px;border-radius:50%;z-index:102;pointer-events:none;background:radial-gradient(circle,#fff 0%,var(--gold) 55%,transparent 72%);box-shadow:0 0 10px 2px rgba(201,168,76,.7);opacity:0;transition:opacity .3s;will-change:transform}
 #scroll-orb.on{opacity:1}
 #scroll-orb::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:1px solid rgba(201,168,76,.9);opacity:0;transform:scale(.4)}
 #scroll-orb.pop::after{animation:fzOrbPop .6s cubic-bezier(.2,.8,.2,1)}
