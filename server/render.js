@@ -52,7 +52,7 @@ function layout(o) {
     '<meta name="robots" content="' + robots + '" />\n' + canonical +
     '<meta name="theme-color" content="#0a0f1e" />\n<link rel="icon" href="/favicon.ico" sizes="any" />\n<link rel="apple-touch-icon" href="/apple-touch-icon.png" />\n' + og +
     '<link rel="preload" as="font" type="font/woff2" href="/fonts/bebas-neue-latin.woff2" crossorigin />\n<link rel="preload" as="font" type="font/woff2" href="/fonts/dm-sans-latin.woff2" crossorigin />\n' +
-    '<link rel="stylesheet" href="/guia.css?v=' + CSS_V.guia + '" /><link rel="stylesheet" href="/capturas.css?v=' + CSS_V.capturas + '" /><link rel="stylesheet" href="/ios.css?v=' + CSS_V.ios + '" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261207" defer></script>\n' +
+    '<link rel="stylesheet" href="/guia.css?v=' + CSS_V.guia + '" /><link rel="stylesheet" href="/capturas.css?v=' + CSS_V.capturas + '" /><link rel="stylesheet" href="/ios.css?v=' + CSS_V.ios + '" /><script src="/ios.js?v=20261112" defer></script><script src="/engage.js?v=20261222" defer></script>\n' +
     (o.ld ? '<script type="application/ld+json">\n' + jsonLd(o.ld) + '\n</script>\n' : '') +
     '<link rel="stylesheet" href="/scenes.css?v=' + CSS_V.scenes + '" />\n</head>\n<body>\n' +
     '<div class="fz-scene" aria-hidden="true"><div class="sc on" data-scene="zona"></div></div>\n' +
