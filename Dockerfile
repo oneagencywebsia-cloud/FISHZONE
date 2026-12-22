@@ -62,6 +62,8 @@ COPY pesca-en-jaen.html /usr/share/nginx/html/pesca-en-jaen.html
 COPY pesca-en-cadiz.html /usr/share/nginx/html/pesca-en-cadiz.html
 COPY pesca-en-huelva.html /usr/share/nginx/html/pesca-en-huelva.html
 COPY pesca-embalse-iznajar.html /usr/share/nginx/html/pesca-embalse-iznajar.html
+COPY pesca-embalse-la-brena-ii.html /usr/share/nginx/html/pesca-embalse-la-brena-ii.html
+COPY pesca-embalse-guadalmellato.html /usr/share/nginx/html/pesca-embalse-guadalmellato.html
 COPY licencia-pesca-maritima-recreo-andalucia.html /usr/share/nginx/html/licencia-pesca-maritima-recreo-andalucia.html
 COPY pesca-en-almeria.html /usr/share/nginx/html/pesca-en-almeria.html
 COPY donde-pescar-en-andalucia.html /usr/share/nginx/html/donde-pescar-en-andalucia.html
