@@ -58,7 +58,7 @@
     ['En cotos de trucha, ¿qué artes se permiten?',['Cebos artificiales sin muerte y un solo anzuelo sin arponcillo','Gusano y masilla','Cualquier señuelo con triple'],0,'Es captura y suelta con cebo artificial sin muerte.','/pesca-a-mosca-truchas-andalucia.html','Río y embalse'],
     ['¿Qué bonificación tiene la tasa de licencia para menores de 16 años?',['50 %','Ninguna','Es gratis'],0,'La bonificación no exime de solicitar la licencia; menores de 14 años necesitan además autorización del tutor.','/licencia-de-pesca-en-andalucia.html','Empezar'],
     ['¿Para qué sirve la «cola de rata» en surfcasting?',['Para atraer peces','Para evitar roturas al lanzar con plomos pesados','Para medir la profundidad'],1,'Es una línea de choque cónica que absorbe el tirón del lance.','/surfcasting-costa-andalucia.html','Mar'],
-    ['¿Qué especie es el barbo comizo?',['Luciobarbus comizo, autóctono del Guadalquivir','Una carpa exótica','Un híbrido de siluro'],0,'Vive en corriente moderada sobre grava y piedra.','/pesca-del-barbo-iberico.html','Río y embalse'],
+    ['¿Qué barbo es el más común en el Guadalquivir?',['El barbo andaluz (Luciobarbus sclateri)','El barbo comizo','El barbo del Ebro'],0,'El comizo vive hoy en el Tajo y el Guadiana; del Guadalquivir se considera desaparecido.','/pesca-del-barbo-iberico.html','Río y embalse'],
     ['Desde 2026, ¿cómo se declaran las capturas de pesca recreativa en el mar?',['Con la app PescaREC','No se declaran','Por carta'],0,'Según el Ministerio, es obligatorio desde el 20 de marzo de 2026 para quien tiene licencia marítima de recreo.','/licencia-pesca-maritima-recreo-andalucia.html','Mar']
   ];
   var BASE=location.pathname.replace(/\/index\.html$/,'/');
