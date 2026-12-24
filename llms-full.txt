@@ -1,5 +1,5 @@
 # FishZone: pesca en Andalucía (texto ampliado)
-> Resumen y preguntas frecuentes de cada guía de https://fishzone.es/. Las normas pueden cambiar: confirma en la fuente oficial enlazada en cada página. Generado el 22 de diciembre de 2026.
+> Resumen y preguntas frecuentes de cada guía de https://fishzone.es/. Las normas pueden cambiar: confirma en la fuente oficial enlazada en cada página. Generado el 24 de diciembre de 2026.
 
 ## Dónde pescar en Córdoba (2026): Genil, embalses y zonas
 URL: https://fishzone.es/pesca-en-cordoba.html
@@ -41,7 +41,7 @@ El equipo estándar de carpfishing es una caña de 12 ft (3,60 m) con 2,75-3,5 l
 ## Pesca del black bass en Andalucía: señuelos y temporada
 URL: https://fishzone.es/pesca-black-bass-andalucia.html
 
-El black bass solo se pesca en las aguas autorizadas por la normativa de la Junta (por ejemplo La Breña II, Puente Nuevo o Guadalmellato). Sus mejores meses son abril y mayo y, de nuevo, septiembre y octubre, y funciona bien con vinilos, spinnerbaits y señuelos de superficie.
+El black bass solo se pesca en las aguas autorizadas por la normativa de la Junta (por ejemplo La Breña II, Puente Nuevo o Guadalmellato). Su mejor época es la primavera (de abril a junio), con una segunda ventana en septiembre y octubre, y funciona bien con vinilos, spinnerbaits y señuelos de superficie.
 
 **¿Cuál es la mejor época para el black bass?** La primavera (abril–junio), durante y tras la freza, cuando está más agresivo. Septiembre es la segunda mejor ventana.
 
@@ -52,7 +52,7 @@ El black bass solo se pesca en las aguas autorizadas por la normativa de la Junt
 ## Siluro en Andalucía: qué es, tamaño y si se puede pescar
 URL: https://fishzone.es/pesca-del-siluro-en-andalucia.html
 
-El siluro (Silurus glanis) es el pez de agua dulce más grande de Europa y uno de los más buscados en otros países. En Andalucía, sin embargo, es una especie exótica invasora, y por eso la normativa lo trata al revés que al black bass o a la carpa: no se pesca, se controla. Esta página resume lo que dice la ley, con las fuentes para que puedas comprobarlo tú mismo.
+No, en Andalucía no se puede pescar siluro: no figura entre las especies pescables en aguas continentales y, según la Junta, su pesca está prohibida. Si se captura de forma fortuita, debe sacrificarse y no devolverse al agua. Fuente oficial: Portal de Caza y Pesca de la Junta de Andalucía.
 
 **¿Qué es el siluro?** El siluro (Silurus glanis) es el pez de agua dulce más grande de Europa, un superdepredador introducido en España. En Andalucía es una especie exótica invasora: no se puede pescar y, si se captura de forma fortuita, debe sacrificarse y no devolverse al agua.
 
@@ -113,7 +113,7 @@ Sí. Para pescar en aguas continentales de Andalucía necesitas la licencia de p
 
 **¿Qué multa hay por pescar sin licencia?** Pescar sin licencia, o sin el permiso del coto cuando hace falta, es una infracción leve según la Ley 8/2003 de Andalucía, con multa de 60 a 600 euros.
 
-**¿La licencia de Andalucía vale en otras comunidades?** La licencia continental andaluza vale en las aguas continentales de Andalucía. Para varias comunidades existe desde 2026 la licencia interautonómica de pesca (25 euros, un año).
+**¿La licencia de Andalucía vale en otras comunidades?** La licencia continental andaluza vale en las aguas continentales de Andalucía. Para varias comunidades existe desde 2026 la licencia interautonómica de pesca (25 euros, un año). Más detalle en la guía de la licencia interautonómica.
 
 **¿Necesito permiso para pescar en un coto?** Sí. Además de la licencia necesitas el permiso del coto. En los cotos de trucha común sin muerte que gestiona la Consejería, el permiso cuesta 5,77 euros en 2026.
 
@@ -137,7 +137,7 @@ URL: https://fishzone.es/tiendas-de-pesca-en-cordoba.html
 
 En Córdoba capital hay cinco tiendas de artículos de pesca en Google Maps: Gab Fishing (C. Compositor Serrano Lucena, 7), La Pasión por la Pesca (C. Ingeniero Ribera, 5), Coletas Carp (C. Venerable Juan de Santiago, 13), Deportes Márquez (C. Enrique Redel, 19) y Limit Bass (C. Doctor Antonio Manzanares, 4). Para material básico está Decathlon, y para empezar a pescar carpa y barbo bastan 30-50 €. Confirma horarios antes de ir.
 
-**¿Hay tiendas de pesca cerca de mí en Córdoba?** Sí. En Córdoba capital hay tiendas especializadas tanto en el centro como en polígonos industriales. En la provincia encuentras tiendas en Pozoblanco (Los Pedroches), Lucena y Aguilar (Campiña Sur), y Peñarroya (Guadiato). Si no hay tienda cerca, las tiendas online con envío 24h son una alternativa fiable para material técnico.
+**¿Hay tiendas de pesca cerca de mí en Córdoba?** Sí. En Córdoba capital figuran en Google Maps, entre las tiendas de artículos de pesca, Gab Fishing, La Pasión por la Pesca, Coletas Carp, Deportes Márquez y Limit Bass (comprobadas el 3 de octubre de 2026). Fuera de la capital la oferta es más reducida: busca en el mapa junto al nombre del municipio y llama antes de ir. Para material técnico, las tiendas online son una alternativa.
 
 **¿Cuál es la mejor tienda de pesca en Córdoba?** Depende de lo que busques: Decathlon es la mejor opción para iniciarte con material básico y precio ajustado (marca Caperlan). Las tiendas especializadas locales ganan cuando necesitas cebo fresco, asesoramiento sobre los embalses de la zona o montajes específicos para carpfishing y barbo.
 
@@ -145,9 +145,9 @@ En Córdoba capital hay cinco tiendas de artículos de pesca en Google Maps: Gab
 
 **¿Dónde comprar material de pesca en Córdoba?** En Decathlon (Córdoba capital) para material básico, en tiendas especializadas locales para asesoramiento y cebo fresco, y en tiendas online españolas para marcas premium con envío a la provincia.
 
-**¿Cuánto cuesta empezar a pescar?** Un equipo básico de iniciación (caña con carrete, sedal, anzuelos y cebo) puede costar entre 30 y 60 €. Suficiente para pescar carpa y barbo en aguas libres del Genil.
+**¿Cuánto cuesta empezar a pescar?** Un equipo básico de iniciación (caña con carrete, sedal, anzuelos y cebo) puede costar entre 30 y 50 €. Suficiente para pescar carpa y barbo en aguas libres del Genil.
 
-**¿Qué cebo compro para los embalses de Córdoba?** Maíz dulce y gusano para empezar; boilies y pellets si haces carpfishing; vinilos y crankbaits para black bass.
+**¿Qué cebo compro para los embalses de Córdoba?** Maíz dulce y lombriz para empezar, o masilla; para black bass, vinilos y crankbaits. Los boilies y pellets no figuran en la lista de cebos autorizados (art. 9.2 de la Orden de 2023) y en Iznájar están prohibidos, igual que la lombriz.
 
 ## Aprender a pescar desde cero: guía para principiantes
 URL: https://fishzone.es/guia-principiantes-pesca.html
@@ -191,7 +191,7 @@ El spinning consiste en lanzar un señuelo artificial y recuperarlo imitando a u
 ## Montajes de carpfishing: Hair, Chod, helicóptero y cuál usar
 URL: https://fishzone.es/montajes-carpfishing.html
 
-El Hair Rig es el montaje base del carpfishing y el primero que debes aprender. El Chod Rig presenta el cebo sobre fondos con lodo o vegetación, el helicóptero evita enredos en lances largos y el Ronnie o German Rig presenta boilies flotantes justo sobre el fondo. La clave de todos es el auto-clavado con un plomo pesado y fijo. En Andalucía, recuerda: cebar está prohibido y se permiten como máximo dos cañas.
+El Hair Rig es el montaje base del carpfishing y el primero que debes aprender. El Chod Rig presenta el cebo sobre fondos con lodo o vegetación, el helicóptero evita enredos en lances largos y el Ronnie o German Rig presenta boilies flotantes justo sobre el fondo. La clave de todos es el auto-clavado con un plomo pesado y fijo. En Andalucía, recuerda: cebar está prohibido y se permiten como máximo dos cañas. En aguas continentales de Andalucía, los boilies no figuran en la lista de cebos autorizados (art. 9.2 de la Orden de 2023) y en Iznájar están prohibidos.
 
 **¿Qué montaje de carpfishing es mejor para empezar?** El Hair Rig básico con plomo fijo: sencillo, se auto-clava y funciona en la mayoría de fondos limpios. Cuando lo domines, añade el Chod Rig para fondos con lodo o vegetación.
 
@@ -217,7 +217,7 @@ El maíz dulce es el cebo más fiable para empezar con la carpa: barato, visible
 ## Qué comprar para pesca a spinning | FishZone
 URL: https://fishzone.es/que-comprar-para-pesca-a-spinning.html
 
-El spinning es de las técnicas que menos equipo pide para empezar: una caña, un carrete, línea y un puñado de señuelos. El error típico es comprar un maletín enorme de señuelos y una caña que no encaja con lo que se quiere pescar. Esta es la lista corta, ordenada por prioridad.
+Para empezar a spinning necesitas, por este orden: un carrete de bobina fija de talla 2500-3000, una caña ligera-media de 2,10-2,40 m, trenzado fino de 0,10-0,15 mm con bajo de fluorocarbono de 0,20-0,30 mm y 6-8 señuelos bien elegidos (vinilos, una cucharilla, un crankbait y un jerkbait), además de alicate, tijeras, desanzuelador y gafas polarizadas. Antes de pescar, saca la licencia que corresponda.
 
 **¿Qué necesito para empezar a pescar a spinning?** Una caña de spinning ligera-media de 2,10-2,40 m, un carrete de talla 2500-3000 con freno suave, trenzado fino con un bajo de fluorocarbono y un surtido corto de señuelos: 3-4 vinilos con cabezas plomadas, una cucharilla, un crankbait y un jerkbait.
 
@@ -230,7 +230,7 @@ El spinning es de las técnicas que menos equipo pide para empezar: una caña, u
 ## Qué comprar para surfcasting | FishZone
 URL: https://fishzone.es/que-comprar-para-surfcasting.html
 
-El surfcasting pide más material que otras modalidades porque hay que lanzar lejos, aguantar el oleaje y mantener el aparejo fijo en el fondo. Aun así, no hace falta comprarlo todo el primer día. Esta es la lista de lo que de verdad necesitas, ordenada por prioridad.
+Para empezar en surfcasting necesitas una caña de unos 4,20 m y 100-200 g de acción, un carrete de bobina larga de talla 6000-8000, nailon de 0,28-0,35 mm con cola de rata, plomos de agarre de 100-150 g, aparejos de varios anzuelos y soporte de caña, frontal y cubo de cebo. Como primer cebo, gusana. Para pescar desde la playa hace falta la licencia de pesca marítima de recreo.
 
 **¿Qué necesito para empezar con el surfcasting?** Una caña de surfcasting de unos 4,20 m y 100-200 g de acción, un carrete de bobina larga talla 6000-8000, nailon con cola de rata, plomos de agarre, aparejos de varios anzuelos y accesorios como soporte de caña, frontal y cubo de cebo.
 
@@ -243,7 +243,7 @@ El surfcasting pide más material que otras modalidades porque hay que lanzar le
 ## Primera salida de pesca: checklist y errores | FishZone
 URL: https://fishzone.es/primera-salida-de-pesca-checklist.html
 
-La primera salida de pesca marca si te engancha o te frustras. Casi todos los problemas del principiante se evitan preparando el día antes y marcando objetivos realistas. Esta es la guía práctica: checklist, elección del sitio y los errores más comunes.
+Para tu primera salida de pesca lleva la licencia en vigor, la caña y el carrete montados y revisados, unos pocos señuelos o cebos, alicate, tijeras, desanzuelador, agua, protección solar y una bolsa para la basura. Elige un sitio accesible donde esté permitido pescar. En ríos y embalses, el horario general va de una hora antes de salir el sol a una hora después de ponerse; algunos embalses con normas propias lo limitan de sol a sol.
 
 **¿Qué debo llevar en mi primera salida de pesca?** La licencia en vigor, el equipo básico montado y revisado, unos pocos señuelos o cebos, alicate, tijeras y desanzuelador, agua, protección solar, calzado de agarre y una bolsa para llevarte la basura. Recuerda que el horario hábil va de una hora antes de la salida del sol a una hora después de su puesta, así que un frontal te sirve para montar y recoger.
 
@@ -348,7 +348,7 @@ Para la pesca submarina en Andalucía la Junta expide la licencia marítima de r
 
 **¿Puedo empezar sin experiencia previa en el mar?** Es muy recomendable un curso de apnea y sentirte cómodo en el agua antes. La pesca submarina exige buena forma acuática; ve poco a poco y en pareja.
 
-## Pesca en Sevilla: embalses, Guadalquivir y licencia (2026)
+## Dónde pescar en Sevilla: embalses, Guadalquivir y licencia (2026)
 URL: https://fishzone.es/pesca-en-sevilla.html
 
 En la provincia de Sevilla se pesca sobre todo en embalses sevillanos como El Pintado, Torre del Águila, El Gergal, Huesna, Cala y Puebla de Cazalla, con el black bass como especie estrella, y en el Guadalquivir y el río Viar, con barbo y carpa. En El Gergal, Huesna y Cala no está autorizada la navegación (tampoco kayak) ni el pato. El Pintado y Torre del Águila tienen navegación confinada, y en Torre del Águila el pato está suspendido. Melonares es refugio de pesca: allí no se pesca. Necesitas la licencia de pesca continental de la Junta (8,14 € al año en 2026).
@@ -617,7 +617,7 @@ En noviembre en Andalucía destacan el lucio (solo en embalses autorizados), la 
 ## Qué hacer si pescas un siluro por accidente en Andalucía
 URL: https://fishzone.es/blog/que-hacer-si-pescas-un-siluro.html
 
-Puede pasar: estás pescando carpa o lucio en un embalse grande, la caña se dobla como nunca y, al final, aparece un pez con barbillones. Es un siluro. Lo que decidas en ese momento importa, porque no es una especie que se pueda devolver. Esta es la guía rápida.
+Si pescas un siluro por accidente en Andalucía, no lo devuelvas al agua ni lo traslades vivo: su pesca está prohibida y el ejemplar debe sacrificarse, de forma rápida y con el menor sufrimiento posible. Fuente: Portal de Caza y Pesca de la Junta de Andalucía.
 
 ## Sobre FishZone | Quiénes somos y por qué nace este proyecto
 URL: https://fishzone.es/sobre-fishzone.html
@@ -627,7 +627,7 @@ FishZone es una guía de pesca creada desde Santaella (Córdoba) con experiencia
 ## Montaje Hair Rig paso a paso para carpfishing
 URL: https://fishzone.es/montaje-hair-rig-carpfishing.html
 
-El Hair Rig es un montaje en el que el cebo (normalmente un boilie) no va pinchado en el anzuelo, sino atado a él con un pequeño «pelo» de línea. La carpa aspira el boilie sin notar el metal y, al intentar escupirlo, el anzuelo queda libre y se clava en el labio. Se hace con unos 20-25 cm de trenzado blando, un anzuelo del 4 al 8 y un pelo que deje el boilie a 1-2 cm de la curva del anzuelo.
+El Hair Rig es un montaje en el que el cebo (normalmente un boilie) no va pinchado en el anzuelo, sino atado a él con un pequeño «pelo» de línea. La carpa aspira el boilie sin notar el metal y, al intentar escupirlo, el anzuelo queda libre y se clava en el labio. Se hace con unos 20-25 cm de trenzado blando, un anzuelo del 4 al 8 y un pelo que deje el boilie a 1-2 cm de la curva del anzuelo. En aguas continentales de Andalucía, los boilies no figuran en la lista de cebos autorizados (art. 9.2 de la Orden de 2023) y en Iznájar están prohibidos.
 
 **¿Qué longitud debe tener el pelo?** La justa para que el boilie quede a 1-2 cm de la curva del anzuelo y cuelgue libre. Si es demasiado largo, el anzuelo puede no entrar en la boca al aspirar el cebo; si queda pegado al anzuelo, el metal se nota más.
 
@@ -642,7 +642,7 @@ El Hair Rig es un montaje en el que el cebo (normalmente un boilie) no va pincha
 ## Chod Rig: montaje paso a paso y cuándo usarlo
 URL: https://fishzone.es/montaje-chod-rig-carpfishing.html
 
-El Chod Rig es un montaje para presentar un boilie flotante (pop-up) sobre fondos con lodo, algas u hojas, donde un montaje normal quedaría tapado. Un bajo rígido y muy corto, con el anzuelo y el pop-up, corre por la línea madre, de modo que el cebo queda por encima del fondo, visible, caiga donde caiga el plomo.
+El Chod Rig es un montaje para presentar un boilie flotante (pop-up) sobre fondos con lodo, algas u hojas, donde un montaje normal quedaría tapado. Un bajo rígido y muy corto, con el anzuelo y el pop-up, corre por la línea madre, de modo que el cebo queda por encima del fondo, visible, caiga donde caiga el plomo. En aguas continentales de Andalucía, los boilies no figuran en la lista de cebos autorizados (art. 9.2 de la Orden de 2023) y en Iznájar están prohibidos.
 
 **¿Cuándo debo usar el Chod Rig?** En fondos con lodo, hojas o vegetación, donde un montaje normal quedaría oculto, y cuando no conoces el fondo y quieres que el cebo quede siempre visible.
 

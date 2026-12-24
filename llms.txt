@@ -10,6 +10,8 @@ Comunidad gratuita de WhatsApp: https://chat.whatsapp.com/Cn9MtWiwwnvDSQU1Wx3j5s
 - Mar: licencia de pesca marítima de recreo, distinta de la continental; desde el 20 de marzo de 2026 hay que declarar capturas con PescaREC (Ministerio).
 - El Decreto 205/2023 (pesca marítima recreativa en aguas interiores) fue anulado por el TSJA en diciembre de 2025.
 - El siluro es especie invasora y su pesca está prohibida.
+- Ríos y embalses: horario general de una hora antes de la salida del sol a una hora después de la puesta (algunos embalses, solo de sol a sol); no se puede pescar de noche.
+- Cebos naturales autorizados en aguas continentales: cereales, leguminosas, patata cocida, lombriz, asticot y masilla (con restricciones en aguas trucheras y en Iznájar). Usar peces como cebo está prohibido, y cebar las aguas también, salvo en competiciones oficiales de la Federación Andaluza (Orden de 13/01/2023, art. 9).
 - Guía principal: https://fishzone.es/donde-pescar-en-andalucia.html
 - Texto ampliado para asistentes: https://fishzone.es/llms-full.txt
 
@@ -33,7 +35,7 @@ Comunidad gratuita de WhatsApp: https://chat.whatsapp.com/Cn9MtWiwwnvDSQU1Wx3j5s
 
 - [Normativa de pesca continental en Andalucía: Orden 2023](https://fishzone.es/normativa-pesca-continental-andalucia.html): Qué dice la Orden de 2023 sobre la pesca continental en Andalucía: especies, tallas, periodos, horario, cebos, cebado y cañas. Con fuentes oficiales.
 - [Dónde pescar en Córdoba (2026): Genil, embalses y zonas](https://fishzone.es/pesca-en-cordoba.html): Dónde se puede (y dónde no) pescar en Córdoba: Genil, Iznájar, La Breña II, Bembézar y refugios. Normas, especies y licencia.
-- [Pesca en Sevilla: embalses, Guadalquivir y licencia (2026)](https://fishzone.es/pesca-en-sevilla.html): Dónde pescar en la provincia de Sevilla: embalses sevillanos, el Guadalquivir, especies, tiendas y la licencia necesaria.
+- [Dónde pescar en Sevilla: embalses, Guadalquivir y licencia (2026)](https://fishzone.es/pesca-en-sevilla.html): Dónde pescar en la provincia de Sevilla: embalses sevillanos, el Guadalquivir, especies, tiendas y la licencia necesaria.
 - [Pesca en Málaga: embalses, normas y refugios (2026)](https://fishzone.es/pesca-en-malaga.html): Dónde se puede (y dónde no) pescar en Málaga: embalses del Guadalhorce, La Viñuela y La Concepción, mejillón cebra, refugios de pesca y licencia.
 - [Pesca en Granada: cotos de trucha y refugios (2026)](https://fishzone.es/pesca-en-granada.html): Dónde se puede pescar en Granada: 8 cotos de trucha común, 4 de arco iris, mejillón cebra en Bermejales y Colomera, y los ríos de Sierra Nevada vedados.
 - [Pesca en Jaén: cotos de trucha y embalses (2026)](https://fishzone.es/pesca-en-jaen.html): Dónde se puede pescar en Jaén: 10 cotos de trucha común, 10 de arco iris, el río Borosa, mejillón cebra en La Fernandina y Giribaile y los refugios de Cazorla y Segura.
@@ -45,7 +47,7 @@ Comunidad gratuita de WhatsApp: https://chat.whatsapp.com/Cn9MtWiwwnvDSQU1Wx3j5s
 - [Licencia de pesca marítima de recreo en Andalucía (2026)](https://fishzone.es/licencia-pesca-maritima-recreo-andalucia.html): Licencia de pesca marítima de recreo en Andalucía: las 4 clases, cómo sacarla y la declaración obligatoria de capturas con PescaREC (2026).
 - [Pesca en Andalucía 2026: dónde pescar y qué licencia](https://fishzone.es/donde-pescar-en-andalucia.html): Pesca en Andalucía: dónde pescar en las 8 provincias, qué licencia necesitas para río o mar, especies y normas oficiales, en una sola guía.
 - [Pesca en Almería: coto Andarax, refugios y costa (2026)](https://fishzone.es/pesca-en-almeria.html): Dónde se puede pescar en Almería: el coto de trucha Andarax, las aguas trucheras de Andarax y Adra, los refugios de Sierra Nevada y la costa almeriense.
-- [Embalses para pescar en Andalucía 2026: normas y tramos](https://fishzone.es/embalses-de-andalucia.html): Iznájar, La Breña II, Bembézar, Encinarejo y Rules: especies, normas especiales y dónde se puede pescar. Con ubicaciones en Google Maps.
+- [Embalses para pescar en Andalucía 2026: normas y tramos](https://fishzone.es/embalses-de-andalucia.html): Embalses para pescar en Andalucía: Iznájar, La Breña II, Bembézar, Encinarejo y Rules, con especies, normas, tramos permitidos y mapa.
 - [Calendario de pesca en Andalucía 2026: qué pescar cada mes](https://fishzone.es/calendario-de-pesca-en-andalucia.html): Mes a mes, qué especie pica en Andalucía, con qué técnica y en qué zona. Planifica tus salidas de enero a diciembre con el calendario de FishZone.
 - [Especies invasoras en la pesca: qué hacer](https://fishzone.es/especies-invasoras-pesca-andalucia.html): Especies invasoras en la pesca en Andalucía: qué son, siluro y mejillón cebra, qué hacer con una captura y cómo limpiar tu equipo para no propagarlas.
 - [Tiendas de pesca en Córdoba: direcciones y qué comprar (2026)](https://fishzone.es/tiendas-de-pesca-en-cordoba.html): Tiendas de pesca en Córdoba capital con su dirección, dónde comprar online y en Decathlon, y cuánto cuesta de verdad empezar a pescar.
